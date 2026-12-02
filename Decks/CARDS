@@ -17,8 +17,7 @@
    1 E Water Nympho: 5 FT PC disguised 54
    1 E Water Nympho: 5* FT PC disguised 67
    8 L $300 Haircut: 6** FT item rich 98
-   3 L 'Cyril': 1 Archer PC disguised 94
-   2 L 'Cyril': 6** Archer PC disguised 128 - backslap, healall, payback
+   3 L 'Cyril': 6** Archer PC disguised 128 - backslap, healall, payback
    2 L 10k Bling Brian: 1 FG PC rich 90
    6 L 10k Bling Brian: 6** FG PC rich 122 - bomb, crippleall, hijack
   14 L 1940s Farnsworth: 6** FT PC disguised 128 - burn, payback, punch
@@ -28,7 +27,7 @@
    9 L 3004 Olympics: 6** FT item athletic 98
    1 L 3rd Grade Hayley: 1 AD PC educated 94
    2 L 3rd Grade Hayley: 6** AD PC educated 128 - crippleall, enlarge, motivate
-   6 L 4 Skore: 1 KotH item musical 70
+   7 L 4 Skore: 1 KotH item musical 70
    1 L 4 Skore: 1* KotH item musical 79
    9 L 4 Skore: 6** KotH item musical 98
    6 L 400 Proof Whiskey: 1 AD item drunk 76
@@ -45,7 +44,7 @@
    1 L ADD Luanne: 6** KotH PC hyper 128 - craze, jab, leech
    3 L ATV Kahn: 1 KotH PC vehicle 94
    4 L ATV Kahn: 6** KotH PC vehicle 128 - burn, enlarge, punch
-   4 L Abelard: 1 Archer item animal 73
+   5 L Abelard: 1 Archer item animal 73
    9 L Abelard: 6** Archer item animal 101
    1 L Absinthe: 1 BB item drunk 70
    1 L Absinthe: 6** BB item drunk 98
@@ -55,7 +54,7 @@
    1 L Action Delivery Force Leela: 1 FT PC fighter 51
    1 L Action Delivery Force Leela: 2* FT PC fighter 69
    1 L Action Delivery Force Zoidberg: 6** FT PC fighter 128 - bodyguard, bomb, motivate
-   2 L Action Sequence: 1 AD item fighter 71
+   3 L Action Sequence: 1 AD item fighter 71
    6 L Action Sequence: 6** AD item fighter 102
    2 L Adequately-Sized Sausages: 1 FG item food 84
    3 L Adequately-Sized Sausages: 6** FG item food 116
@@ -84,16 +83,17 @@
    9 L Alamo Merch: 6** KotH item drunk 98
    3 L Albino Rhino: 1 AD item animal 80
    2 L Albino Rhino: 6** AD item animal 112
-   2 L Alien Bagpipes: 1 FT item musical 69
+   3 L Alien Bagpipes: 1 FT item musical 69
    9 L Alien Bagpipes: 6** FT item musical 99
    5 L Alien Squish Toy: 1 FT item toy 73
    7 L Alien Squish Toy: 6** FT item toy 104
    3 L All Hail Mom: 1 FT PC artistic 94
-   6 L All Hail Mom: 6** FT PC artistic 128 - backslap, bodyguard, motivate
+   9 L All Hail Mom: 6** FT PC artistic 128 - backslap, bodyguard, motivate
    1 L Allergic Reaction: 1 Archer PC food 94
    8 L Alpha House: 1 BB item educated 70
    6 L Alpha House: 6** BB item educated 98
    1 L Alpha Yak Stan: 6** AD PC fighter 128 - cheerall, leech, shieldall
+   1 L Altered DNA Stewie: 1 FG PC tech 94
    7 L Altered DNA Stewie: 6** FG PC tech 128 - enrage, hijack, motivate
    9 L Amazing Deal Jacket: 6** AD item disguised 106
    1 L American Giggolo: 1 FG PC disguised 94
@@ -104,7 +104,7 @@
    4 L Amped Up: 6** KotH item hyper 101
    6 L Andre the Giant 3000: 6** BB PC disguised 128 - bunker, burn, punch
    2 L Android Bullock: 1 AD PC tech 94
-   2 L Angry Bullock: 1 AD PC fighter 94
+   3 L Angry Bullock: 1 AD PC fighter 94
    1 L Angry Bullock: 6** AD PC fighter 128 - craze, hijack, payback
    3 L Angry Drunk: 1 Archer PC drunk 94
    1 L Angry Drunk: 6** Archer PC drunk 128 - cheer, hijack, payback
@@ -134,14 +134,14 @@
    3 L Archaeologist: 6** KotH item educated 116
    2 L Archer Klaus: 1 AD PC athletic 81
    3 L Archer Klaus: 6** AD PC athletic 122 - gas, leech, payback
-   5 L Arcturan Kung Fu: 1 FT item fighter 70
+   6 L Arcturan Kung Fu: 1 FT item fighter 70
    3 L Arcturan Kung Fu: 6** FT item fighter 98
    2 L Ark Sketch: 1 KotH item artistic 70
    8 L Ark Sketch: 6** KotH item artistic 98
    1 L Arlen Men's Choir: 6** KotH PC musical 128 - leech, motivate, payback
    3 L Arlen YMCA: 1 KotH item fighter 70
    7 L Arlen YMCA: 6** KotH item fighter 98
-   3 L Armed Booby Traps: 1 KotH item armed 70
+   5 L Armed Booby Traps: 1 KotH item armed 70
    4 L Armed Booby Traps: 6** KotH item armed 98
    1 L Army Quagmire: 6** FG PC armed 128 - bodyguard, bomb, cheerall
    3 L Army Tank Zapp: 6** FT PC armed 119 - bomb, craze, gas
@@ -158,10 +158,8 @@
    2 L Asphyxiation: 6** FG item hyper 107
    1 L Ass-Kicker Hank: 1 KotH PC fighter 51
    2 L Assassin Bender: 6** FT PC armed 101 - bomb, craze, leech
-   2 L Assault Dolphin: 1 Archer PC armed 46
-   9 L Assault Dolphin: 6** Archer PC armed 124 - burn, craze, punch
-   2 L Assault Rifle: 1 KotH item armed 84
-   1 L Assault Rifle: 6** KotH item armed 116
+  10 L Assault Dolphin: 6** Archer PC armed 124 - burn, craze, punch
+   5 L Assault Rifle: 6** KotH item armed 116
    3 L Atlantic City Gambler: 1 AD item disguised 67
    9 L Atlantic City Gambler: 6** AD item disguised 96
   15 L Aunt Gayle: 1 BB char 54
@@ -183,7 +181,7 @@
    2 L Bacon Weight: 6** BB PC armed 99 - gas, hijack, sturdy
    2 L Bad Boy Kif: 1 FT PC vehicle 94
    3 L Bad Boy Kif: 6** FT PC vehicle 128 - heal, payback, shieldall
-   2 L Bad Things Are Bad: 1 BB item musical 75
+   3 L Bad Things Are Bad: 1 BB item musical 75
    4 L Bad Things Are Bad: 6** BB item musical 106
    1 L Bad Tina: 1 BB PC educated/hyper 94
    1 L Bad Tina: 6** BB PC educated/hyper 128 - craze, jab, punch
@@ -194,6 +192,7 @@
    1 L Bahama Mama: 1 AD PC drunk 98
    2 L Bahama Mama: 6** AD PC drunk 134 - craze, crippleall, hijack
    8 L Baked Evil Monkey: 6** FG item hyper 98
+   1 L Ballet Meg: 1 FG PC artistic 45
    8 L Ballet Meg: 6** FG PC artistic 105 - burn, gas, punch
   18 L Balloon Fight: 6** BB PC armed 106 - bomb, boost, punch
    1 L Balloon Sniper: 6** BB PC armed 128 - boost, heal, punch
@@ -205,15 +204,18 @@
    2 L Banjo Boomhauer: 1 KotH PC musical 94
    1 L Banjo Boomhauer: 6** KotH PC musical 128 - cheer, craze, motivate
    3 L Banjo Moment: 1 BB item musical 84
+   2 L Bank Scuffle Frond: 1 BB PC armed 94
    6 L Barbados Slim: 1 FT item athletic 70
    1 L Barbados Slim: 2* FT item athletic 76
    1 L Barbados Slim: 6** FT item athletic 98
    3 L Barfest: 1 FT item drunk 75
    3 L Barfest: 6** FT item drunk 106
-  43 L Barry Dylan: 1 Archer char 54
+  45 L Barry Dylan: 1 Archer char 54
    5 L Barry Dylan: 1** Archer char 81
   12 L Barry Dylan: 6** Archer char 94
-   6 L Barry Robinson: 1 AD char 54
+  11 L Barry Robinson: 1 AD char 54
+   2 L Barry Robinson: 1* AD char 66
+   2 L Barry Robinson: 1** AD char 81
   12 L Barry Robinson: 6** AD char 94
    2 L Barry on Fire: 1 AD PC hyper 94
    2 L Barry on Fire: 6** AD PC hyper 128 - enrage, healall, hijack
@@ -228,9 +230,9 @@
    1 L Basketball Joe: 1 FG PC athletic 79
    3 L Bass Drum Stan: 1 AD PC musical 94
    2 L Battle Axe Peggy: 6** KotH PC armed 98 - craze, heal
-   1 L Battle Cry Cleveland: 1 FG PC armed 94
+   3 L Battle Cry Cleveland: 1 FG PC armed 94
    1 L Bayonet Cotton: 1 KotH PC armed 84
-   5 L Bazonga Bazooka: 1 BB item armed 70
+   4 L Bazonga Bazooka: 1 BB item armed 70
    9 L Bazonga Bazooka: 6** BB item armed 98
    3 L Bazooka Shark Bomber: 1 AD item armed 70
    7 L Bazooka Shark Bomber: 6** AD item armed 98
@@ -245,6 +247,7 @@
    3 L Bedtime Doll Hayley: 6** AD PC toy 103 - burn, gas, leech
    1 L Bedtime Stories: 1 FG item disguised 70
    3 L Bedtime Stories: 6** FG item disguised 98
+   1 L Beef Filled Colon: 1 KotH item artistic 70
    2 L Beefsquatch: 6** BB PC food 128 - craze, leech, sturdy
    2 L Beer Bottle Toast: 1 KotH PC drunk 49
    1 L Beer Chugger Meg: 1 FG PC drunk 90
@@ -260,7 +263,7 @@
    3 L Bender's Clowns: 6** FT PC artistic 101 - bomb, crippleall, sturdy
    1 L Bender's Ducklings: 2* FT PC animal 73
   15 L Bender's Ducklings: 6** FT PC animal 108 - craze, heal, motivate
-  30 L Bender: 1 FT char 54
+  31 L Bender: 1 FT char 54
   17 L Bender: 6** FT char 94
    1 L BenderIsGreat34: 6** FT PC toy 106 - jab, punch, sturdy
    1 L Bending School Grad: 1 FT PC educated 47
@@ -293,7 +296,7 @@
    1 L Big Bad Brian: 6** FG PC disguised 128 - craze, jab, recover
    5 L Big Boy Karate: 1 FT item fighter 70
    8 L Big Boy Karate: 6** FT item fighter 98
-   1 L Big Mountain Fudge Cake: 1 KotH item musical 70
+   2 L Big Mountain Fudge Cake: 1 KotH item musical 70
    7 L Big Mountain Fudge Cake: 6** KotH item musical 98
    2 L Bigfoot: 1 FT item animal 69
    9 L Bigfoot: 6** FT item animal 99
@@ -337,8 +340,7 @@
    9 L Board Game: 6** AD item toy 104
    1 L Boat Murder: 1 AD item armed 73
    9 L Boat Murder: 6** AD item armed 104
-   3 L Bob Archer: 1 Archer PC food 94
-   8 L Bob Archer: 6** Archer PC food 128 - craze, hijack, motivate
+   9 L Bob Archer: 6** Archer PC food 128 - craze, hijack, motivate
    3 L Bob's Burgers: 1 BB item food 70
    1 L Bob's Burgers: 6** BB item food 98
    3 L Bob's Mustache Unit: 6** BB PC tech 128 - bodyguard, enrage, recover
@@ -364,6 +366,7 @@
    1 L Bong Rips Francine: 6** AD PC hyper 114 - bunker, gas, heal
    5 L Bongo Drums: 1 KotH item musical 76
    1 L Bongo Drums: 6** KotH item musical 108
+   1 L Book Lover Gayle: 1 BB PC educated 94
    1 L Book Lover Gayle: 6** BB PC educated 128 - bunker, burn, payback
    1 L Book Signing Stewie: 6** FG PC artistic 122 - burn, cripple, hijack
    2 L Book of Spells: 1 BB item disguised 70
@@ -394,16 +397,16 @@
   19 L Bourbon Barry: 6** Archer PC drunk 128 - enrage, gas, healall
    2 L Bourbon For Breakfast: 1 Archer PC drunk 94
    1 L Bourbon For Breakfast: 6** Archer PC drunk 128 - crippleall, hijack, recover
-  22 L Bowling Team: 1 Archer item athletic 75
+  23 L Bowling Team: 1 Archer item athletic 75
    2 L Bowling Team: 6** Archer item athletic 103
    1 L Box Wine: 1 AD item drunk 73
    4 L Box Wine: 6** AD item drunk 101
    2 L Boxing Hank: 6** KotH PC fighter 128 - payback, punch, sturdy
    1 L Boxing Luanne: 1 KotH PC athletic 75
    2 L Boxing Luanne: 6** KotH PC athletic 114 - burn, hijack, punch
-   6 L Boxing Ring: 1 KotH item fighter 73
+   7 L Boxing Ring: 1 KotH item fighter 73
    5 L Boxing Ring: 6** KotH item fighter 101
-   2 L Boy Crazy Louise: 1 BB PC hyper 82
+   3 L Boy Crazy Louise: 1 BB PC hyper 82
    2 L Boy Crazy Louise: 6** BB PC hyper 122 - craze, cripple, hijack
    1 L Boy Crazy: 6** BB PC hyper 105 - heal, hijack, shieldall
    1 L Boy Tina: 1 BB PC disguised 69
@@ -448,8 +451,7 @@
    2 L Buff Fry: 6** FT PC athletic 100 - craze, shieldall
    2 L Buffalo Bill: 1 Archer item disguised 84
    1 L Buffalo Bill: 6** Archer item disguised 116
-   4 L Building Graffiti: 1 FT item artistic 80
-   4 L Building Graffiti: 6** FT item artistic 112
+   5 L Building Graffiti: 6** FT item artistic 112
   38 L Bullock: 1 AD char 54
    2 L Bullock: 1** AD char 84
   15 L Bullock: 6** AD char 94
@@ -463,13 +465,13 @@
    4 L Burger Suit: 1 BB item disguised 70
    1 L Burgerboss Bob: 1 BB PC hyper/toy 48
    1 L Burgerboss Bob: 2* BB PC hyper/toy 70
-   1 L Burgerboss Jimmy: 1 BB PC toy 94
+   2 L Burgerboss Jimmy: 1 BB PC toy 94
    1 L Burgerboss Jimmy: 6** BB PC toy 128 - backslap, hijack, leech
    1 L Burgers and Fries Louise: 6** BB PC disguised/musical 93 - bomb, gas, heal
    1 L Burglar Cannon: 1 FT item armed 80
    1 L Burglar Cannon: 6* FT item armed 101
    3 L Burglar Cannon: 6** FT item armed 112
-  13 L Burglar Karaoke: 1 FG item musical 79
+  14 L Burglar Karaoke: 1 FG item musical 79
    1 L Burglar Karaoke: 1* FG item musical 90
    2 L Burglar Karaoke: 6** FG item musical 107
    5 L Busbike: 1 FG item athletic 80
@@ -483,7 +485,7 @@
    5 L Butterjunk Fighters: 1 FT item fighter 73
    5 L Butterjunk Fighters: 6** FT item fighter 101
    1 L Butterscotch Cookies: 1 BB item hyper 70
-   2 L Buy Me A Rainbow: 1 FG item musical 75
+   3 L Buy Me A Rainbow: 1 FG item musical 75
    1 L Buy Me A Rainbow: 2* FG item musical 88
    2 L Buzzsaw: 1 FG item artistic 70
    8 L Buzzsaw: 6** FG item artistic 98
@@ -503,10 +505,12 @@
   11 L Cafeteria Frond: 6** BB PC food 128 - backslap, burn, punch
    3 L Cafeteria Meg: 1 FG PC fighter 90
    1 L Caffeinated Lana: 1 Archer PC hyper 94
+   2 L Cake Decorating Krieger: 1 Archer PC artistic 94
+   1 L Cake Decorating Krieger: 6** Archer PC artistic 128 - backslap, bunker, enrage
    2 L Cake Knife: 1 BB PC armed 49
    3 L Calculon's Pride: 1 FT PC rich 94
    2 L Calculon's Pride: 6** FT PC rich 128 - enrage, hijack, recover
-  19 L Calculon: 1 FT char artistic 54
+  23 L Calculon: 1 FT char artistic 54
    3 L Calculon: 1* FT char artistic 69
    2 L Calculon: 1** FT char artistic 82
   12 L Calculon: 6** FT char artistic 94
@@ -529,6 +533,7 @@
    2 L Captain Feathers: 6** BB PC animal 106 - bodyguard, gas, punch
    1 L Captain Leela: 1 FT PC vehicle 94
    2 L Captain Leela: 6** FT PC vehicle 128 - bunker, cheerall, shieldall
+   1 L Cardboard Boat Tina: 1 BB PC artistic 90
   16 L Cardboard Boat Tina: 6** BB PC artistic 124 - gas, hijack, payback
    3 L Cardboard Peter: 1 FG item disguised 80
    3 L Cardboard Peter: 6** FG item disguised 112
@@ -540,10 +545,10 @@
    1 L Caricature Art Seamus: 1 FG PC artistic 94
    1 L Caricature Art Seamus: 6** FG PC artistic 128 - bodyguard, cheerall, hijack
    3 L Cartel Klaus: 6** AD PC armed 98 - gas, hijack, leech
-  69 L Carter: 1 FG char rich 54
+  70 L Carter: 1 FG char rich 54
    3 L Carter: 1* FG char rich 66
   13 L Carter: 6** FG char rich 94
-   1 L Cartography Seamus: 1 FG PC educated 94
+   2 L Cartography Seamus: 1 FG PC educated 94
    3 L Cartoon Rush Hour: 1 AD item vehicle 75
    5 L Cartoon Rush Hour: 6** AD item vehicle 103
    1 L Cash Stacked Peter: 1 FG PC rich 94
@@ -568,31 +573,31 @@
   20 L Ceramics Gene: 6** BB PC artistic 115 - craze, cripple, gas
    1 L Chainsaw Hank: 1 KotH PC armed 55
    2 L Chainsaw Spider: 6** BB PC armed 113 - bunker, burn, craze
-   1 L Chalkboard Malory: 1 Archer PC artistic 94
+   1 L Chalkboard Malory: 6** Archer PC artistic 128 - bomb, burn, gas
    1 L Cham-Pag-En Zapp: 1 FT PC drunk/rich 53
    1 L Cham-Pag-En Zapp: 2* FT PC drunk/rich 72
    8 L Cham-Pag-En Zapp: 6** FT PC drunk/rich 103 - bodyguard, cripple, heal
    1 L Chamber of Understanding: 6** FT PC musical 128 - heal, recover, shieldall
    2 L Champagne Calculon: 1 FT PC drunk 94
   16 L Champagne Calculon: 6** FT PC drunk 128 - hijack, payback, shieldall
-   4 L Champagne Fountain: 1 FT item drunk 80
+   5 L Champagne Fountain: 1 FT item drunk 80
    2 L Champagne Fountain: 6** FT item drunk 112
    9 L Champagne Toast Fry: 6** FT PC drunk 107 - bunker, burn, motivate
    7 L Champagne Toast Leela: 6** FT PC drunk 118 - craze, jab, motivate
    1 L Charts and Graphs: 6** AD PC educated 128 - motivate, punch, recover
-   1 L Cheer Knife Connie: 1 KotH PC armed 94
+   2 L Cheer Knife Connie: 1 KotH PC armed 94
    3 L Cheer Knife Connie: 6** KotH PC armed 128 - bodyguard, motivate, punch
-   3 L Cheerleader Tammy: 1 BB PC athletic 94
-   2 L Cheerleader Tammy: 6** BB PC athletic 128 - backslap, burn, cheerall
+   3 L Cheerleader Tammy: 6** BB PC athletic 128 - backslap, burn, cheerall
    1 L Cheesers: 2* AD item animal 90
    1 L Cheesers: 6** AD item animal 108
    1 L Chef Cat Binge: 6** BB PC drunk 105 - gas, heal, leech
   13 L Chemistry Teacher Peggy: 1 KotH item educated 70
    7 L Cherlene Album Cover: 1 Archer item musical 80
    1 L Cherlene Album Cover: 6** Archer item musical 112
-  44 L Cheryl: 1 Archer char 54
+  48 L Cheryl: 1 Archer char 54
    3 L Cheryl: 1** Archer char 83
   15 L Cheryl: 6** Archer char 94
+   1 L Chex LeMeneux: 1 AD PC athletic 37
    1 L Chick-Chicken Chick Fight: 1 FG PC fighter 94
    2 L Chick-Chicken Chick Fight: 6** FG PC fighter 128 - bodyguard, healall, hijack
    1 L Chicken Fight: 1 FG PC fighter 50
@@ -607,9 +612,9 @@
    2 L Chimdale Spa: 6** AD item rich 106
    3 L Chinchilla Addict Wayne: 1 BB item hyper 70
    1 L Chinchilla Addict Wayne: 2* BB item hyper 80
-   2 L Chip II: 1 KotH item toy 71
+   3 L Chip II: 1 KotH item toy 71
    5 L Chip II: 6** KotH item toy 102
-   1 L Chip: 1 KotH item toy 70
+   3 L Chip: 1 KotH item toy 70
    3 L Chipmunk Mask Francine: 1 AD PC animal 85
    3 L Chipmunk Mask Francine: 6** AD PC animal 122 - bodyguard, hijack, payback
    1 L Chocolate Addict Zapp: 1 FT PC hyper 94
@@ -624,6 +629,7 @@
    1 L Chris's Favorite Chicken: 1 FG PC animal 55
    1 L Chris's Favorite Chicken: 2* FG PC animal 73
    9 L Christian Skaters: 6** KotH item athletic 98
+   1 L Christmas Cigar Bomb: 1 FT item hyper 70
    8 L Christmas Cigar Bomb: 6** FT item hyper 99
    1 L Christmas Lights Bender: 2* FT PC toy 107
    2 L Christmas Punchout: 6** BB PC fighter 96 - hijack, leech, punch
@@ -633,7 +639,7 @@
    5 L Christobel's Painting: 6** FG item artistic 98
    1 L Chunky Blast Offs: 6** BB PC hyper 128 - crippleall, heal, motivate
    9 L Chunky Blastoffs Candy: 6** BB item hyper 100
-   2 L Cigar Monkeys: 1 FT item hyper 70
+   3 L Cigar Monkeys: 1 FT item hyper 70
    9 L Cigar Monkeys: 6** FT item hyper 102
    3 L Cigar Stan: 6** AD PC hyper 117 - bomb, gas, motivate
    1 L Cigarette Addicts: 1 KotH PC hyper 46
@@ -643,15 +649,16 @@
    3 L City Inspector Bear: 6** AD item toy 108
    1 L Class Spanker: 1 KotH PC fighter 50
    3 L Class Spanker: 6** KotH PC fighter 103 - hijack, payback, punch
+   1 L Classified Science: 1 AD PC educated 94
    1 L Classified Science: 6** AD PC educated 128 - bunker, craze, leech
-   1 L Claw Crane Louise: 1 BB PC toy 94
-   7 L Claw vs Pincer Fight: 1 FT item fighter 79
+   2 L Claw Crane Louise: 1 BB PC toy 94
+   9 L Claw vs Pincer Fight: 1 FT item fighter 79
    2 L Claw vs Pincer Fight: 6** FT item fighter 107
   35 L Cleveland: 1 FG char 54
    3 L Cleveland: 1** FG char 81
   14 L Cleveland: 6** FG char 94
    9 L Click Addiction: 6** AD item hyper 98
-   1 L Climate Change: 1 FT item educated 70
+   2 L Climate Change: 1 FT item educated 70
    9 L Climate Change: 6** FT item educated 98
    1 L Clobberella: 6** FT PC disguised/hyper 128 - craze, healall, motivate
    1 L Clone Fight: 1 FT item fighter 70
@@ -664,7 +671,7 @@
    2 L Clump of Honeycandy: 6** FT item hyper 112
   17 L Clumsy Claws Zoidberg: 6** FT PC artistic 124 - bunker, motivate, shieldall
    3 L Coach Farnsworth: 6** FT PC athletic 128 - cheerall, punch, shield
-   2 L Coast Guard Bomb: 1 FG item armed 76
+   3 L Coast Guard Bomb: 1 FG item armed 76
    3 L Coast Guard Bomb: 6** FG item armed 108
    2 L Coast Guard Paint: 1 FG PC artistic 90
    1 L Cock Fight Steve: 1 AD PC fighter 61
@@ -712,11 +719,11 @@
   13 L Country Club Stan: 6** AD PC rich 106 - gas, punch, shield
    1 L Country Club Steve: 1 AD PC rich 94
    1 L Country Club Steve: 6** AD PC rich 128 - bodyguard, heal, motivate
-   2 L Courtney's Dad: 1 BB item musical 70
+   4 L Courtney's Dad: 1 BB item musical 70
    1 L Courtney's Dad: 6** BB item musical 98
    4 L Cowboy Kif: 6** FT PC disguised 128 - boost, hijack, sturdy
    2 L Coyote Fighter Chris: 6** FG PC fighter 105 - craze, gas, hijack
-   2 L Crack Bait: 1 KotH item hyper 84
+   3 L Crack Bait: 1 KotH item hyper 84
    3 L Crack Bait: 6** KotH item hyper 116
    2 L Crack hyper Fish: 6** KotH PC hyper 106 - motivate, punch, sturdy
    1 L Crack: 6** AD item hyper 98
@@ -728,7 +735,7 @@
   12 L CrippleTron: 6** FG PC fighter 108 - cripple, crippleall, sturdy
    2 L Crop Top: 1 KotH item disguised 84
    5 L Crop Top: 6** KotH item disguised 116
-   1 L Crossbow: 1 FG item armed 84
+   1 L Crossbow: 6** FG item armed 116
    3 L Cruise Rage Malory: 1 Archer PC hyper 94
    1 L Cruise Rage Malory: 6** Archer PC hyper 128 - craze, jab, leech
    2 L Cubert Farnsworth: 1 FT PC educated 51
@@ -759,13 +766,13 @@
    3 L DNA Testing Zoidberg: 1 FT PC tech 94
    2 L DNA Testing Zoidberg: 6** FT PC tech 128 - enrage, motivate, shield
    1 L Dale to the Rescue: 6** KotH PC armed 128 - burn, heal, shield
-   2 L Dale's Listening Device: 1 KotH PC tech 94
+   3 L Dale's Listening Device: 1 KotH PC tech 94
    2 L Dale's Listening Device: 6** KotH PC tech 128 - crippleall, punch, recover
   12 L Dale: 1 KotH char 54
   17 L Dale: 1* KotH char 68
    3 L Dale: 1** KotH char 82
   17 L Dale: 6** KotH char 94
-   2 L Dallas Museum of Modern Art: 1 KotH item artistic 75
+   3 L Dallas Museum of Modern Art: 1 KotH item artistic 75
    7 L Dallas Museum of Modern Art: 6** KotH item artistic 106
    5 L Dance Battle: 1 BB item fighter 84
    5 L Dance Battle: 6** BB item fighter 116
@@ -824,10 +831,10 @@
    1 L Disco Boomhauer: 1 KotH PC rich 90
    1 L Disco Boomhauer: 6** KotH PC rich 122 - burn, leech, payback
    1 L Disco Peggy: 1 KotH PC rich 89
-  25 L Do The Splits: 1 FT item athletic 75
+  26 L Do The Splits: 1 FT item athletic 75
    2 L Do The Splits: 6** FT item athletic 103
    1 L Dodgeball Steve: 6** AD PC athletic 128 - jab, payback, sturdy
-   1 L Dodgeball: 1 BB item athletic 70
+   2 L Dodgeball: 1 BB item athletic 70
    8 L Dodgeball: 6** BB item athletic 97
    1 L Dog Costume Bullock: 1 AD PC animal 94
    1 L Dog Costume Bullock: 6** AD PC animal 128 - craze, gas, jab
@@ -863,7 +870,7 @@
    1 L Dr. Amy Wong: 1* FT char rich 68
    2 L Dr. Amy Wong: 1** FT char rich 80
   16 L Dr. Amy Wong: 6** FT char rich 94
-   4 L Dr. Banjo: 1 FT item educated 70
+   5 L Dr. Banjo: 1 FT item educated 70
    3 L Dr. Banjo: 6** FT item educated 98
    4 L Dr. Bobbenstein: 1 BB PC disguised 51
    2 L Dr. Bobbenstein: 6** BB PC disguised 102 - craze, jab, leech
@@ -877,10 +884,10 @@
   19 L Dr. Zoidberg: 6** FT char animal 94
    1 L Dragon Costume: 1 BB PC disguised 94
    1 L Dragon Costume: 6** BB PC disguised 128 - cripple, gas, hijack
-  11 L Dragon Statue: 1 Archer item rich 75
+  13 L Dragon Statue: 1 Archer item rich 75
    3 L Dragon Statue: 6** Archer item rich 103
    1 L Dream Guitar: 6** KotH PC musical 102 - gas, motivate, punch
-   2 L Dreamland Band: 1 Archer PC musical 90
+   3 L Dreamland Band: 1 Archer PC musical 90
   10 L Dreamland Band: 6** Archer PC musical 124 - burn, leech, punch
    4 L Dreidel: 1 FT item toy 76
    1 L Dreidel: 1* FT item toy 86
@@ -922,6 +929,7 @@
    1 L Elderly Clothes Meg: 6** FG PC disguised 128 - crippleall, gas, punch
    2 L Elegant Dinner Cheryl: 6** Archer PC rich 128 - healall, motivate, sturdy
    2 L Elevator Art: 1 Archer PC artistic 94
+   1 L Elevator Art: 6** Archer PC artistic 128 - boost, enlarge, shield
    5 L Elzar's Fine Cuisine: 1 FT item food 70
    1 L Elzar's Fine Cuisine: 6** FT item food 98
    1 L Emu Wrangler: 6** KotH PC animal 128 - craze, jab, payback
@@ -958,7 +966,7 @@
    3 L Explosive Lana: 1 Archer PC tech 94
    1 L Explosive Lana: 6** Archer PC tech 128 - bomb, craze, hijack
    9 L Exterminator Nancy: 6** KotH item armed 96
-   1 L Exterminator Truck Dale: 1 KotH PC vehicle 94
+   2 L Exterminator Truck Dale: 1 KotH PC vehicle 94
    2 L Exterminator Truck Dale: 6** KotH PC vehicle 128 - burn, heal, punch
    1 L Eye-Eye Seamus: 1 FG PC toy 94
    1 L Eyephone Fry: 6** FT PC toy 102 - bunker, enlarge, recover
@@ -974,7 +982,7 @@
    1 L Falconer Hayley: 6** AD PC animal 105 - bodyguard, bomb, heal
    2 L Family Fracas: 1 BB PC rich 63
    1 L Family Tree Steve: 6** AD PC artistic 124 - bomb, boost, sturdy
-   3 L Fan Art Jimmy: 1 BB PC artistic 94
+   2 L Fan Art Jimmy: 6** BB PC artistic 128 - enrage, healall, sturdy
    9 L Fancy Ladies: 1 Archer item disguised 79
    1 L Fancy Ladies: 1* Archer item disguised 88
    2 L Fancy Ladies: 6** Archer item disguised 107
@@ -997,6 +1005,7 @@
    2 L Fashion Fight: 1 BB PC fighter 94
    1 L Fashion Fight: 6** BB PC fighter 128 - craze, leech, recover
    2 L Fashion Wrestling: 6** BB item fighter 98
+   1 L Faster Than the Speed of Love: 6** FG PC artistic 128 - backslap, enrage, leech
    1 L Fat Suit Bob: 1 BB PC disguised 90
   10 L Father Archer: 6** Archer PC disguised 132 - gas, hijack, payback
    1 L Feed the Dodo: 1 AD PC animal 65
@@ -1049,13 +1058,13 @@
    9 L Flight Suit: 6** Archer item athletic 104
    2 L Float Kickers: 1 BB item fighter 70
    9 L Float Kickers: 6** BB item fighter 98
-  13 L Floral Arrangement: 1 Archer item artistic 75
+  14 L Floral Arrangement: 1 Archer item artistic 75
    3 L Floral Arrangement: 6** Archer item artistic 103
    2 L Flower Boys: 1 AD item disguised 70
    9 L Flower Boys: 6** AD item disguised 98
   13 L Flu Shot: 1 FG item hyper 79
    2 L Flu Shot: 6** FG item hyper 107
-   1 L Food Addict Leela: 1 FT PC hyper 68
+   2 L Food Addict Leela: 1 FT PC hyper 68
   25 L Food Addict Leela: 6** FT PC hyper 108 - crippleall, motivate, shieldall
    4 L Food High: 1 BB item hyper 73
    4 L Food High: 6** BB item hyper 104
@@ -1065,7 +1074,7 @@
    6 L Food Truck: 1 BB item vehicle 70
    9 L Food-O-Matic Martinis: 6** FT item drunk 98
    1 L Foodie Fighter Bob: 2* BB PC fighter 93
-   1 L Foodstalk: 1 BB item food 75
+   2 L Foodstalk: 1 BB item food 75
    1 L Foodstalk: 6** BB item food 103
   11 L Football Coach Roger: 6** AD PC athletic 128 - bodyguard, motivate, punch
    3 L Football Coach: 6** AD item athletic 112
@@ -1079,9 +1088,8 @@
   14 L Francine Smith: 6** AD char 94
    2 L Frank the Snake: 1 KotH PC animal 94
    1 L Frank the Snake: 6** KotH PC animal 128 - gas, hijack, jab
-   3 L Frat Boy Terrorists: 1 FG item armed 70
-   1 L Frat Boy Terrorists: 2* FG item armed 83
-   2 L Frat Boy Terrorists: 6** FG item armed 98
+   1 L Frat Boy Terrorists: 1 FG item armed 70
+   3 L Frat Boy Terrorists: 6** FG item armed 98
    1 L Freezer Burn: 6** FT PC armed 103 - cripple, gas, healall
    3 L Freezer Dome: 1 BB item athletic 70
    6 L Freezer Dome: 6** BB item athletic 98
@@ -1090,6 +1098,7 @@
    2 L Freezerdome Gene: 6** BB PC athletic 101 - bodyguard, craze, cripple
    2 L Freezerdome Louise: 6** BB PC athletic 97 - boost, jab, punch
    1 L Fresh Start: 1 BB PC armed 43
+   1 L Fried Chick: 1 AD PC animal 94
    1 L Fried Chick: 6** AD PC animal 128 - bodyguard, boost, cheer
    1 L Fruit Basket Cotton: 1 KotH PC food 94
    1 L Fruit Basket Cotton: 6** KotH PC food 128 - bomb, burn, recover
@@ -1107,7 +1116,9 @@
    3 L Fur Coat: 1 Archer item rich 84
    4 L Fur Coat: 6** Archer item rich 116
    2 L Furry Bullock: 6** AD PC toy 128 - craze, leech, punch
+   1 L Furry Convention: 1 AD item disguised 70
    9 L Furry Convention: 6** AD item disguised 98
+   1 L Future Period Dale: 1 KotH PC disguised 94
   12 L Future Period Dale: 6** KotH PC disguised 128 - cheerall, healall, hijack
    1 L Future Rich Snot: 1 AD PC rich 74
    1 L Future Rich Snot: 2* AD PC rich 91
@@ -1116,16 +1127,17 @@
    1 L Gaga Ball: 1 BB PC athletic 44
    1 L Galapagos Tortoise: 1 FT PC animal 73
    1 L Gallant Bender: 2* FT PC rich 91
+   1 L Gambler Cotton: 1 KotH PC rich 94
   10 L Gambler Cotton: 6** KotH PC rich 128 - cheerall, crippleall, healall
    4 L Gambling Drunk: 6** Archer PC drunk 124 - gas, payback, punch
-   1 L Game Machine Gene: 1 BB PC toy 94
+   2 L Game Machine Gene: 1 BB PC toy 94
    1 L Game Machine Zoidberg: 1 FT PC toy 90
    5 L Game Machine Zoidberg: 6** FT PC toy 124 - healall, leech, motivate
    1 L Game Night Jeff: 1 AD PC toy 70
    2 L Game Station Savings: 1 KotH PC rich 94
    2 L Gamer Jeff: 1 AD PC toy 94
    3 L Gamer Jeff: 6** AD PC toy 128 - bunker, cheerall, shield
-   2 L Gamer Joseph: 1 KotH PC toy 94
+   3 L Gamer Joseph: 1 KotH PC toy 94
    4 L Gamer Joseph: 6** KotH PC toy 128 - backslap, hijack, payback
    2 L Gamer Stan: 1 AD PC toy 90
    4 L Gamer Stan: 6** AD PC toy 124 - cheerall, healall, punch
@@ -1191,14 +1203,14 @@
    6 L Graffiti Mural: 6** AD item artistic 98
   10 L Graffitier Lewis: 1 AD item artistic 75
    6 L Graffitier Lewis: 6** AD item artistic 103
-   6 L Grandma's Xmas Fruitcake: 1 FT item armed 68
+   8 L Grandma's Xmas Fruitcake: 1 FT item armed 68
    3 L Grandma's Xmas Fruitcake: 6** FT item armed 100
    1 L Grandmother Archer: 1 Archer PC toy 94
    1 L Grandmother Archer: 1* Archer PC toy 105
    2 L Grandmother Archer: 6** Archer PC toy 128 - cheerall, healall, hijack
    8 L Gravity Control: 1 AD item tech 84
    9 L Gravity Control: 6** AD item tech 116
-  14 L Greebles: 1 Archer item food 75
+  15 L Greebles: 1 Archer item food 75
    1 L Greebles: 6** Archer item food 103
    1 L Green Beer: 1 BB PC drunk 64
   22 L Green Beer: 6** BB PC drunk 111 - enlarge, gas, jab
@@ -1223,7 +1235,7 @@
    1 L Guns Beat Karate: 1 AD PC fighter 56
    6 L Gunter: 1 FT item animal 79
    2 L Gunter: 6** FT item animal 107
-   2 L Gym Equipment: 1 KotH item athletic 70
+   3 L Gym Equipment: 1 KotH item athletic 70
    9 L Gym Equipment: 6** KotH item athletic 98
    2 L Gymnast Fighter Stewie: 6** FG PC fighter 114 - bomb, hijack, motivate
    6 L HR Dolphin: 1 Archer item toy 73
@@ -1268,9 +1280,10 @@
    5 L Heaven Gun: 1 AD item armed 80
    6 L Heaven Gun: 6** AD item armed 112
    7 L Heavy Metal Hayley: 6** AD PC disguised/musical 103 - cheerall, motivate, sturdy
+   1 L Hello Molly: 1 FG PC hyper 94
    4 L Henry Haber Debater: 1 BB item educated 70
    1 L Henry Haber Debater: 6** BB item educated 98
-  44 L Here VR: 1 BB item tech 70
+  45 L Here VR: 1 BB item tech 70
    1 L Hermaphrodite: 1 FT PC animal 74
   22 L Hermes Conrad: 1 FT char 54
    2 L Hermes Conrad: 1** FT char 81
@@ -1291,8 +1304,7 @@
    3 L High School Hank: 6** KotH PC educated 116 - burn, leech, payback
    2 L High School Linda: 1 BB PC educated 46
    5 L High School Linda: 6** BB PC educated 99 - bodyguard, hijack, motivate
-   1 L Hiking Jeff: 1 AD PC athletic 94
-   1 L Hiking Jeff: 2* AD PC athletic 106
+   1 L Hiking Jeff: 6** AD PC athletic 128 - hijack, payback, punch
    2 L Himalayan Observatory Monks: 1 FT item fighter 70
    4 L Himalayan Observatory Monks: 6** FT item fighter 98
    5 L Hip Hop Bob: 6** BB PC musical 102 - craze, crippleall, punch
@@ -1300,11 +1312,11 @@
    1 L History Test Chris: 6** FG PC educated 116 - bodyguard, bomb, burn
    6 L Holiday Punch: 1 BB item drunk 69
    9 L Holiday Punch: 6** BB item drunk 102
-   8 L Hologram Happy Hour: 1 Archer item drunk 79
+   9 L Hologram Happy Hour: 1 Archer item drunk 79
    2 L Hologram Happy Hour: 6** Archer item drunk 107
-   3 L Holographic Washington: 1 KotH item artistic 70
-   1 L Holographic Washington: 6** KotH item artistic 98
-   1 L Holophonor Hits: 1 FT item musical 70
+   1 L Holographic Washington: 1 KotH item artistic 70
+   2 L Holographic Washington: 6** KotH item artistic 98
+   2 L Holophonor Hits: 1 FT item musical 70
    1 L Holophonor Hits: 6** FT item musical 98
    1 L Holy Disguise Mayor West!: 1 FG PC disguised 94
    1 L Home Ec Teacher: 1 BB PC educated 54
@@ -1312,9 +1324,9 @@
   12 L Home Ec Teacher: 6** BB PC educated 108 - bomb, jab, punch
    2 L Home Golf: 1 KotH item athletic 76
    5 L Home Golf: 6** KotH item athletic 108
-  29 L Home Sniper: 1 FG item armed 75
+  30 L Home Sniper: 1 FG item armed 75
    2 L Home Sniper: 6** FG item armed 103
-   2 L Homecoming King Chris: 1 FG PC disguised 63
+   3 L Homecoming King Chris: 1 FG PC disguised 63
    1 L Honey Mustache Stewie: 1 FG PC disguised 54
    2 L Honey Mustache Stewie: 6** FG PC disguised 97 - craze, gas, jab
    5 L Hooked On A Feline: 1 KotH item animal 70
@@ -1359,7 +1371,7 @@
    1 L Hunky Killer Louise: 2* BB PC disguised 71
    1 L Hurdles Bobby: 1 KotH PC athletic 80
    1 L Hurdles Bobby: 2* KotH PC athletic 97
-   3 L Hypnotoad: 1 FT item hyper 70
+   1 L Hypnotoad: 1 FT item hyper 70
   12 L Hypnotoad: 6** FT item hyper 98
    9 L I Hate Old People: 6** AD item fighter 100
    4 L I am Mona: 6** BB PC musical 98 - craze, leech
@@ -1380,14 +1392,14 @@
    9 L In Flight Fight: 6** AD item athletic 100
    8 L In Your Face Mort!: 1 BB item fighter 75
    3 L In Your Face Mort!: 6** BB item fighter 103
-   1 L In-Law Punch: 1 FT item fighter 76
+   2 L In-Law Punch: 1 FT item fighter 76
    9 L In-Law Punch: 6** FT item fighter 108
    7 L Inappropriate Erection: 6** Archer PC rich 128 - craze, enlarge, sturdy
    3 L Inaugural Beatdown: 1 FG item fighter 73
    4 L Inaugural Beatdown: 6** FG item fighter 104
-   1 L Inferior Tobacco Gayle: 1 KotH item hyper 71
+   2 L Inferior Tobacco Gayle: 1 KotH item hyper 71
    9 L Inferior Tobacco Gayle: 6** KotH item hyper 102
-   4 L Instruction Manual: 1 FG item educated 76
+   6 L Instruction Manual: 1 FG item educated 76
    1 L Instructional Video Stewie: 1 FG PC educated 85
    1 L Instructional Video Stewie: 2* FG PC educated 99
    3 L Instructional Video Stewie: 6** FG PC educated 122 - cripple, hijack, motivate
@@ -1412,7 +1424,7 @@
    7 L Jamaican House Painter: 6** AD item artistic 104
    4 L James Woods High School: 1 FG item educated 70
    9 L James Woods High School: 6** FG item educated 98
-   3 L Jar of Change: 1 KotH item rich 70
+   4 L Jar of Change: 1 KotH item rich 70
    7 L Jar of Change: 6** KotH item rich 98
    5 L Javed: 1 BB item educated 80
    1 L Jazz Hands: 1 Archer PC musical 90
@@ -1452,7 +1464,7 @@
    1 L Jose Servo: 1 FT PC drunk 58
    2 L Jose Servo: 6** FT PC drunk 102 - heal, leech, punch
    1 L Joseph's Forbidden Moves: 6** KotH PC musical 128 - enrage, motivate, sturdy
-  33 L Joseph: 1 KotH char 54
+  34 L Joseph: 1 KotH char 54
   12 L Joseph: 6** KotH char 94
    3 L Josh Gedgie Boy Scientist: 1 FT item educated 70
    8 L Josh Gedgie Boy Scientist: 6** FT item educated 98
@@ -1479,7 +1491,7 @@
    3 L Kahn Portrait: 1 KotH item artistic 76
    1 L Kahn Portrait: 6** KotH item artistic 108
    3 L Kahn's Pills: 6** KotH PC hyper 128 - burn, payback, punch
-  25 L Kahn: 1 KotH char 54
+  26 L Kahn: 1 KotH char 54
    1 L Kahn: 1* KotH char 68
    3 L Kahn: 1** KotH char 83
   12 L Kahn: 6** KotH char 94
@@ -1490,7 +1502,7 @@
    6 L Karaoke Principal: 1 FG item musical 70
    8 L Karaoke Principal: 6** FG item musical 98
    8 L Karaoke Zapp: 6** FT PC musical 106 - enlarge, payback, recover
-  27 L Karaoke: 1 FG item musical 73
+  28 L Karaoke: 1 FG item musical 73
    3 L Karaoke: 6** FG item musical 101
    2 L Karate Fry: 1 FT PC fighter 94
    1 L Karate Stewie: 6** FG PC fighter 107 - boost, craze, punch
@@ -1498,7 +1510,7 @@
    6 L Katana Trisha Takanawa: 6** FG item armed 98
    7 L Katz: 6** FT PC animal 106 - crippleall, hijack, leech
    2 L Keep My Robo Eye on You: 1 BB PC tech 94
-   1 L Kentucky Slims: 1 FT item hyper 70
+   2 L Kentucky Slims: 1 FT item hyper 70
    9 L Kentucky Slims: 6** FT item hyper 98
    1 L Keyboard Joe: 1 FG PC musical 73
    3 L Kidnapped Quagmire: 6** FG PC vehicle 128 - hijack, payback, shield
@@ -1513,12 +1525,12 @@
    2 L Killaton: 1 AD item animal 70
    2 L Killaton: 6** AD item animal 98
    1 L Killer Plant Fight: 1 Archer PC fighter 94
-   3 L King Steve: 1 AD PC disguised 94
-   3 L King Steve: 6** AD PC disguised 128 - cripple, enlarge, payback
+   4 L King Steve: 6** AD PC disguised 128 - cripple, enlarge, payback
+   1 L Kitchen Knife Francine: 1 AD PC armed 94
    1 L Kitchen Knife Snot: 1 AD PC armed 76
    1 L Kitchen Knife Snot: 2* AD PC armed 89
    4 L Kitchen Knife Snot: 6** AD PC armed 114 - gas, jab, leech
-  17 L Klaus Heisler: 1 AD char animal 54
+  18 L Klaus Heisler: 1 AD char animal 54
   21 L Klaus Heisler: 6** AD char animal 94
    1 L Klaus's Comic: 1 AD PC artistic 68
    1 L Klaus's Comic: 2* AD PC artistic 83
@@ -1527,7 +1539,7 @@
    4 L Klein's Beer: 6** FT item drunk 98
    2 L Klepto Bender: 6** FT PC hyper 102 - hijack, shieldall, sturdy
   14 L Knife Fight Stewie: 6** FG PC armed 103 - craze, cripple, hijack
-   3 L Knifelight: 1 Archer PC armed 94
+   1 L Knifelight: 6** Archer PC armed 128 - bunker, craze, gas
    2 L Knight Louise: 1 BB PC fighter 79
    1 L Knitting Peter: 1 FG PC artistic 73
    1 L Kofta: 1 Archer PC animal 94
@@ -1541,17 +1553,18 @@
    1 L Krieger's Drum Set: 6** Archer item musical 108
    8 L Krieger's Lab: 1 Archer item educated 75
    4 L Krieger's Lab: 6** Archer item educated 103
-  35 L Krieger: 1 Archer char 54
-   5 L Krieger: 1** Archer char 80
+  40 L Krieger: 1 Archer char 54
+   8 L Krieger: 1** Archer char 80
   15 L Krieger: 6** Archer char 94
    1 L Krotchlikniov: 6** AD PC fighter 122 - gas, hijack, leech
    3 L Kuchi Kopi Sculptor: 1 BB PC artistic 52
    4 L Kuchi Kopi Story Time: 6** BB PC toy 128 - enlarge, gas, payback
-   7 L Kuchi Kopi Walkie Talkie!: 1 BB item tech 79
+   9 L Kuchi Kopi Walkie Talkie!: 1 BB item tech 79
    4 L Kuchi Kopi Walkie Talkie!: 6** BB item tech 107
    3 L Kumite Fighter Cyril: 1 Archer PC fighter 94
    1 L Kumite Fighter Cyril: 6** Archer PC fighter 128 - crippleall, leech, shieldall
    1 L LARP Bartender Snot: 6** AD item drunk 98
+   1 L Lady Bobbenstein: 1 BB PC disguised 94
    1 L Lady Peckinpaw: 1 AD PC animal 94
    1 L Lady Peckinpaw: 2* AD PC animal 107
    5 L Lady Wrestling: 1 FG item athletic 70
@@ -1560,6 +1573,7 @@
   18 L Lana: 6** Archer char 94
    3 L Land Dinghy Mayor West: 1 FG PC vehicle 94
    8 L Land Dinghy Mayor West: 6** FG PC vehicle 128 - backslap, bodyguard, burn
+   3 L Landship Play: 1 BB item artistic 70
    5 L Landship Play: 6** BB item artistic 98
    2 L Langley Falls Museum of Art: 1 AD item artistic 72
    9 L Langley Falls Museum of Art: 6** AD item artistic 100
@@ -1602,9 +1616,9 @@
    1 L Lights Out Snot: 6** AD PC fighter 128 - bunker, healall, payback
    1 L Lightspeed Briefs: 1 FT item disguised 70
    4 L Lightspeed Briefs: 6** FT item disguised 98
-   1 L Lil Angelo: 1 AD item animal 84
+   2 L Lil Angelo: 1 AD item animal 84
   10 L Lil Angelo: 6** AD item animal 116
-   4 L Limited Edition: 1 Archer item drunk 80
+   6 L Limited Edition: 1 Archer item drunk 80
    5 L Limited Edition: 6** Archer item drunk 112
    2 L Limo Bob: 1 BB PC rich 78
   10 L Limo Bob: 6** BB PC rich 115 - bunker, hijack, motivate
@@ -1624,8 +1638,8 @@
    3 L Lobster Shack Hayley: 1 AD PC food 94
    4 L Lobster Shack Hayley: 6** AD PC food 128 - cheer, punch, shieldall
    1 L Lobster Wedding: 1 BB PC rich 58
-   4 L Loft Party Painter: 1 BB item artistic 84
-   3 L Loft Party Painter: 6** BB item artistic 116
+   2 L Loft Party Painter: 1 BB item artistic 84
+   4 L Loft Party Painter: 6** BB item artistic 116
   14 L Loft Party: 6** FG PC drunk 128 - burn, crippleall, gas
   58 L Lois Griffin: 1 FG char 54
    1 L Lois Griffin: 1* FG char 66
@@ -1644,17 +1658,18 @@
    4 L Love Addict Lois: 6** FG PC hyper 122 - craze, jab, punch
    1 L Love Potion: 1 BB PC hyper 70
    3 L Love, Calculon: 1 FT PC artistic 94
+   1 L Love, Calculon: 6** FT PC artistic 128 - backslap, payback, recover
    2 L Lovey Bears: 1 FT item toy 70
    9 L Lovey Bears: 6** FT item toy 99
    1 L Low End Barry: 1 AD PC musical 94
    1 L Low Leg Lollipops: 1 AD PC athletic 86
    6 L Low Profile: 6** FG item disguised 116
   12 L Lrrr: 6** FT char 94
-  25 L Luanne Platter: 1 KotH char 54
+  26 L Luanne Platter: 1 KotH char 54
    2 L Luanne Platter: 1* KotH char 68
    1 L Luanne Platter: 1** KotH char 81
   20 L Luanne Platter: 6** KotH char 94
-   3 L Lucky Panties Fight: 1 AD PC fighter 94
+   1 L Lucky Panties Fight: 6** AD PC fighter 128 - backslap, burn, leech
    1 L Lulu: 1 BB item animal 70
    2 L Lulu: 6** BB item animal 98
    3 L Luther Thing High School: 1 FT item educated 80
@@ -1675,7 +1690,7 @@
    1 L Makeup Artist Jeff: 6** AD PC artistic 128 - cripple, hijack, sturdy
    1 L Male Amy: 1 FT PC disguised 48
    1 L Mallet Melee Scruffy: 1 FT PC armed 94
-  38 L Malory: 1 Archer char 54
+  43 L Malory: 1 Archer char 54
    1 L Malory: 1* Archer char 67
   12 L Malory: 6** Archer char 94
    6 L Maltese Liquor: 1 FT item drunk 70
@@ -1690,19 +1705,18 @@
    1 L Marionette Louise: 1 BB PC toy 62
    2 L Marksman Malory: 1 Archer PC armed 94
    1 L Marksman Malory: 6** Archer PC armed 128 - boost, bunker, enlarge
-   2 L Martial Arts: 1 KotH item fighter 76
+   3 L Martial Arts: 1 KotH item fighter 76
    4 L Martial Arts: 6** KotH item fighter 108
    1 L Martian Calendar: 1 FT PC artistic 49
    8 L Martian Calendar: 6** FT PC artistic 103 - craze, cripple, punch
    1 L Martian Meg: 1 FG PC tech 94
    3 L Martini Stewie: 6** FG PC drunk 128 - bodyguard, enlarge, punch
-   4 L Marzipan Farm: 1 Archer item artistic 80
-   1 L Marzipan Farm: 6** Archer item artistic 112
+   1 L Marzipan Farm: 1 Archer item artistic 80
+   2 L Marzipan Farm: 6** Archer item artistic 112
    2 L Mascot Car Steve: 6** AD PC vehicle 128 - cripple, heal, recover
   12 L Masked Hero: 6** AD PC disguised 106 - punch, shield, sturdy
    2 L Masquerade Joe: 6** FG PC disguised 119 - bomb, cripple, jab
-   3 L Masquerade Lois: 1 FG PC disguised 76
-  14 L Masquerade Lois: 6** FG PC disguised 116 - gas, healall, hijack
+  15 L Masquerade Lois: 6** FG PC disguised 116 - gas, healall, hijack
    1 L Master Robaire: 6** KotH PC rich 128 - boost, shieldall, sturdy
    1 L Max Jets: 2* AD PC rich 73
    7 L Max Jets: 6** AD PC rich 107 - craze, payback, punch
@@ -1712,6 +1726,7 @@
   11 L Mayor West: 1 FG char 54
   12 L Mayor West: 6** FG char 94
   12 L McBurgertown: 1 FG item food 70
+   1 L Meal Time Zapp: 1 FT PC food 94
    1 L Meat Slap: 1 Archer item fighter 80
    2 L Meat Slap: 6** Archer item fighter 112
    1 L Meatman Sculptor: 1 BB PC artistic 53
@@ -1720,7 +1735,7 @@
    9 L Medicated Eye Drops: 6** BB item hyper 98
   12 L Medicated Stewie: 6** FG PC hyper 105 - bomb, gas, payback
    3 L Medieval Charger: 1 FG item fighter 80
-   1 L Medieval Hank: 1 KotH PC disguised 52
+   2 L Medieval Hank: 1 KotH PC disguised 52
    1 L Medieval Hank: 6** KotH PC disguised 99 - bodyguard, heal, hijack
    1 L Medusa Mom: 6** FT PC hyper 128 - boost, gas, punch
    2 L Meg Football Kickoff: 1 FG PC athletic 80
@@ -1733,15 +1748,13 @@
    2 L Meg's In Charge: 1 FG PC fighter 53
    1 L Meg's Voodoo Doll: 1 FG PC toy 59
    1 L Meg's Voodoo Doll: 6** FG PC toy 98 - bodyguard, bunker, hijack
-   3 L Menstrual Cycle: 1 FG PC vehicle 98
-   1 L Menstrual Cycle: 6** FG PC vehicle 128 - crippleall, gas, payback
+   2 L Menstrual Cycle: 6** FG PC vehicle 128 - crippleall, gas, payback
    1 L Merlot Lois: 1 FG PC drunk 81
    2 L Messy Celebration: 6** BB item hyper 108
    1 L Messy Fridge: 1 Archer item food 80
    8 L Mexican Drug Dealer: 6** KotH item hyper 98
-   5 L Mexican Masks: 1 KotH item artistic 73
-   1 L Mexican Masks: 2* KotH item artistic 86
-   2 L Mexican Masks: 6** KotH item artistic 104
+   3 L Mexican Masks: 1 KotH item artistic 73
+   3 L Mexican Masks: 6** KotH item artistic 104
    1 L Mexican Police: 1 KotH item armed 70
    8 L Mexican Police: 6** KotH item armed 98
   11 L Michael Dangle-low: 6** AD PC artistic 100 - cripple, leech, sturdy
@@ -1756,7 +1769,7 @@
    1 L Military Tux Bill: 1 KotH PC disguised 51
    9 L Military Tux Bill: 6** KotH PC disguised 107 - bodyguard, gas, jab
    9 L Millie's Trampoline: 6** BB item athletic 98
-   3 L Million Dollar Beer Can: 1 KotH item rich 70
+   4 L Million Dollar Beer Can: 1 KotH item rich 70
    3 L Mind Switcher Farnsworth: 1 FT PC educated 70
    5 L Mind Switcher Farnsworth: 6** FT PC educated 112 - gas, hijack, recover
    2 L Mini Car Racing: 1 AD item toy 70
@@ -1765,7 +1778,7 @@
    1 L Miniature B&B: 6** FG item toy 106
    3 L Mint Julep: 1 KotH item drunk 70
    9 L Mint Julep: 6** KotH item drunk 98
-   5 L Miss Jacobson: 1 BB item educated 80
+   6 L Miss Jacobson: 1 BB item educated 80
    9 L Miss Merkin: 1 BB item musical 70
    7 L Miss Merkin: 6** BB item musical 98
   20 L Miss XXXMas: 1 BB item musical 73
@@ -1782,15 +1795,15 @@
    1 L Mobile Desk Hermes: 6** FT PC vehicle 128 - cripple, leech, shield
    8 L Mobile Oppression Palace: 6** FT item armed 98
    3 L Mocktrial Gene: 6** BB PC educated 128 - gas, leech, punch
-   6 L Molotovs: 1 Archer item armed 79
+   8 L Molotovs: 1 Archer item armed 79
    2 L Molotovs: 6** Archer item armed 107
   12 L Mom Safe Box: 1 FT item rich 73
    1 L Mom Safe Box: 1* FT item rich 82
    2 L Mom Safe Box: 6** FT item rich 104
    1 L Mom's Fury: 1 FT PC fighter 94
    3 L Mom's Homestyle X-Cube 360: 1 FT item toy 70
-  25 L Mom: 1 FT char 54
-   2 L Mom: 1* FT char 69
+  26 L Mom: 1 FT char 54
+   3 L Mom: 1* FT char 69
   12 L Mom: 6** FT char 94
   14 L Money Briefcase: 1 Archer item rich 75
    4 L Money Briefcase: 6** Archer item rich 103
@@ -1800,8 +1813,9 @@
    1 L Money Giver Bullock: 2* AD PC rich 106
    2 L Money Giver Bullock: 6** AD PC rich 128 - burn, gas, leech
    1 L Money Hayley: 1 AD PC rich 90
-   2 L Money-Partial Statue: 1 FT item rich 80
+   3 L Money-Partial Statue: 1 FT item rich 80
    4 L Money-Partial Statue: 6** FT item rich 112
+   1 L Monkey Spank Gene: 1 BB PC fighter 94
   20 L Monster Truck: 1 AD item vehicle 80
    5 L Monster Truck: 6** AD item vehicle 112
    1 L Moolisa: 1 BB PC animal 94
@@ -1814,7 +1828,7 @@
    3 L Mori-Carter-y: 6** FG PC rich 128 - cheerall, healall, punch
    2 L Mort At Work: 1 BB PC educated 94
    6 L Mort At Work: 6** BB PC educated 128 - burn, leech, punch
-  50 L Mort: 1 BB char 54
+  52 L Mort: 1 BB char 54
    4 L Mort: 1** BB char 81
   13 L Mort: 6** BB char 94
    2 L Motivational Poster: 1 BB PC artistic 66
@@ -1835,7 +1849,7 @@
    5 L Mr. Fischoeder: 1 BB char rich 54
    4 L Mr. Fischoeder: 6* BB char rich 78
    7 L Mr. Fischoeder: 6** BB char rich 94
-   4 L Mr. Frond: 1 BB char educated 54
+   8 L Mr. Frond: 1 BB char educated 54
    1 L Mr. Frond: 1* BB char educated 67
   12 L Mr. Frond: 6** BB char educated 94
    4 L Mr. Grandy: 1 KotH item educated 70
@@ -1844,7 +1858,7 @@
    6 L Mr. Twilley: 6** KotH item artistic 98
    4 L Ms. LaBonz: 1 BB item educated 70
    3 L Ms. LaBonz: 6** BB item educated 98
-   1 L Multi-Cigar Bender: 1 FT PC hyper 82
+   2 L Multi-Cigar Bender: 1 FT PC hyper 82
    3 L Multicolor Jacket: 1 KotH item disguised 75
    9 L Multicolor Jacket: 6** KotH item disguised 106
    1 L Munchies: 1 AD item hyper 84
@@ -1852,7 +1866,7 @@
    4 L Munchies: 6** AD item hyper 116
    7 L Murdelator: 1 FT item toy 70
    9 L Murdelator: 6** FT item toy 98
-   2 L Museum of Really Modern Art: 1 FT item artistic 70
+   5 L Museum of Really Modern Art: 1 FT item artistic 70
    7 L Museum of Really Modern Art: 6** FT item artistic 98
    3 L Music Teacher Lois: 6** FG PC educated 114 - bomb, cripple, gas
    8 L Music Video Stewie: 6** FG PC musical 97 - leech, punch, sturdy
@@ -1865,9 +1879,11 @@
    2 L My Little Scruffy: 1 FT PC vehicle 94
    1 L My Little Scruffy: 6** FT PC vehicle 128 - backslap, craze, enlarge
    3 L Nacho Bartiromo: 1 AD PC animal 72
-   1 L Naked Gun Barry: 6** AD PC armed 128 - burn, crippleall, enrage
+   3 L Naked Gun Barry: 1 AD PC armed 94
+   6 L Naked Gun Barry: 6** AD PC armed 128 - burn, crippleall, enrage
    1 L Nanny Cam Dino: 1 FG PC toy 62
    6 L Nanny Cam Dino: 6** FG PC toy 102 - bodyguard, burn, craze
+   2 L Nanny Natalia: 1 FG item armed 70
    9 L Nanny Natalia: 6** FG item armed 98
    2 L Napkin Art: 1 BB item artistic 70
    9 L Napkin Art: 6** BB item artistic 98
@@ -1878,7 +1894,7 @@
    2 L Neptunian Slug: 6** FT item animal 102
   14 L Nerd Fight: 1 KotH item fighter 79
    2 L Nerd Fight: 6** KotH item fighter 107
-   3 L Nerd Science Contest: 1 FT item educated 70
+   4 L Nerd Science Contest: 1 FT item educated 70
    9 L Nerd Science Contest: 6** FT item educated 98
    1 L Net Profits Cyril: 1 Archer PC rich 94
    8 L New Brian: 6** FG item animal 98
@@ -1891,7 +1907,7 @@
    5 L New Planet Express Uniform: 1 FT item disguised 76
    1 L Newlyweds: 1 Archer PC rich 94
   12 L Newlyweds: 6** Archer PC rich 128 - cheerall, enrage, hijack
-  16 L Newspaper: 1 Archer item educated 75
+  17 L Newspaper: 1 Archer item educated 75
    3 L Newspaper: 6** Archer item educated 103
    1 L Nibbler Sprint: 1 FT PC athletic 94
    3 L Nibbler Sprint: 6** FT PC athletic 128 - bodyguard, craze, hijack
@@ -1910,7 +1926,7 @@
    1 L No Touchy Sandwich: 1 AD item food 80
    9 L No Touchy Sandwich: 6** AD item food 112
    1 L Noble Fighter Bobby: 1 KotH PC fighter 50
-   3 L Noir Archer Car: 1 Archer item vehicle 75
+   4 L Noir Archer Car: 1 Archer item vehicle 75
    4 L Noir Archer Car: 6** Archer item vehicle 103
    3 L Noir Peter: 1 FG PC vehicle 94
    3 L Noir Peter: 6** FG PC vehicle 128 - bunker, craze, hijack
@@ -1924,7 +1940,7 @@
    1 L Nurse Pam: 1 Archer PC educated 94
    3 L Nutcracker Bender: 1 FT PC disguised 94
    4 L Obedience School Brian: 6** FG PC educated 107 - heal, hijack, payback
-   4 L Obnoxious Mansion: 1 KotH item rich 73
+   5 L Obnoxious Mansion: 1 KotH item rich 73
    1 L Obnoxious Mansion: 2* KotH item rich 86
    6 L Obnoxious Mansion: 6** KotH item rich 104
    2 L Octo-Wrestler Seamus: 1 FG PC fighter 94
@@ -1939,7 +1955,7 @@
    7 L Oktober Brau: 6** FT item drunk 98
    1 L Oktoberfest Hermes: 1 FT PC drunk 49
   12 L Oktoberfest Leela: 6** FT PC drunk 105 - healall, leech, payback
-   1 L Old Barns Calendar: 1 BB PC artistic 94
+   3 L Old Barns Calendar: 1 BB PC artistic 94
    5 L Old Barns Calendar: 6** BB PC artistic 128 - crippleall, motivate, shieldall
    2 L Old Timey Hermes: 1 FT PC disguised 90
    5 L Old Timey Ship: 1 FT item vehicle 79
@@ -1973,11 +1989,12 @@
    6 L Orange Crush Bobby: 6** KotH PC hyper 128 - backslap, hijack, payback
    1 L Organ Hermes: 1 FT PC musical 83
    2 L Organ Hermes: 6** FT PC musical 106 - burn, gas, leech
-   9 L Oscar's Painting: 1 FG item artistic 70
+   1 L Origami Cranes: 1 Archer item artistic 79
+   1 L Origami Cranes: 6** Archer item artistic 107
+   8 L Oscar's Painting: 1 FG item artistic 70
    8 L Oscar's Painting: 6** FG item artistic 98
    2 L Out of this World Cocktail: 1 AD item drunk 80
-   2 L Outlaw Rogu: 1 AD PC armed 94
-   1 L Outlaw Rogu: 6** AD PC armed 128 - cheerall, hijack, motivate
+  12 L Outlaw Rogu: 6** AD PC armed 128 - cheerall, hijack, motivate
    2 L PTA Treasurer Linda: 1 BB PC educated 78
    4 L PTA Treasurer Linda: 6** BB PC educated 121 - payback, punch, sturdy
    3 L Pachinko Amy: 1 FT PC toy 78
@@ -1992,6 +2009,7 @@
    5 L Paintball Dale: 6** KotH PC armed 117 - bodyguard, gas, leech
    1 L Paintball Hank: 2* KotH PC armed 67
    2 L Paintball Hank: 6** KotH PC armed 95 - heal, shieldall, sturdy
+   1 L Painter Francine: 6** AD PC artistic 128 - payback, recover, shield
    1 L Painter Tina: 1 BB PC artistic 79
    2 L Painter Zoidberg: 1 FT PC artistic 84
    2 L Painter Zoidberg: 6** FT PC artistic 122 - craze, gas, payback
@@ -1999,7 +2017,7 @@
    1 L Pam Powered Van: 1 Archer PC vehicle 94
    8 L Pam Powered Van: 6** Archer PC vehicle 128 - enlarge, jab, motivate
    1 L Pam's Back Tattoo: 1 Archer PC artistic 90
-  10 L Pam: 1 Archer char 54
+  11 L Pam: 1 Archer char 54
    1 L Pam: 1* Archer char 69
   11 L Pam: 1** Archer char 82
   14 L Pam: 6** Archer char 94
@@ -2039,7 +2057,7 @@
    4 L Peacenickel: 1 AD item fighter 80
    1 L Peggy's Cassettes: 1 KotH PC musical 94
    1 L Peggy's Cassettes: 6** KotH PC musical 128 - bunker, cripple, heal
-  38 L Peggy: 1 KotH char educated 54
+  39 L Peggy: 1 KotH char educated 54
    1 L Peggy: 1** KotH char educated 79
   14 L Peggy: 6** KotH char educated 94
    2 L Pelican High Five: 1 BB PC animal 94
@@ -2050,7 +2068,7 @@
    3 L Pendlingtonton Steve: 1 AD PC educated 94
    4 L Penguin Attack: 1 FT item animal 73
    4 L Penguin Attack: 6** FT item animal 104
-   2 L Pepper Spray: 1 Archer item armed 80
+   3 L Pepper Spray: 1 Archer item armed 80
    6 L Pepper Spray: 6** Archer item armed 112
    1 L Perfect Husband: 6** AD PC disguised 115 - enlarge, hijack, punch
    3 L Perfect Pair: 1 BB PC drunk 90
@@ -2069,9 +2087,10 @@
    9 L Peter's Drawing: 6** FG item artistic 98
    2 L Peter's Story Clock: 1 FG PC tech 94
    2 L Peter's Story Clock: 6** FG PC tech 128 - enrage, healall, punch
-  12 L Peter: 1 FG char 54
   37 L Peter: 1 FG char drunk 54
    2 L Peter: 1** FG char drunk 80
+   2 L Peter: 6* FG char 81
+  10 L Peter: 6** FG char 94
   17 L Peter: 6** FG char drunk 94
    2 L Petercopter: 1 FG item vehicle 70
    9 L Pewterschmidt Mansion: 6** FG item rich 98
@@ -2092,8 +2111,7 @@
    2 L Pi-Ella: 1 FT item food 84
    6 L Pi-Ella: 6** FT item food 116
    1 L Pick Up Lines: 6** FG PC drunk 104 - burn, cripple, jab
-   3 L Pickle Dip Gayle: 1 BB PC food 94
-   4 L Pickle Dip Gayle: 6** BB PC food 128 - bodyguard, hijack, motivate
+   5 L Pickle Dip Gayle: 6** BB PC food 128 - bodyguard, hijack, motivate
   14 L Pie Addict Chris: 6** FG PC hyper 117 - cripple, healall, hijack
    2 L Pig Calendar Luanne: 6** KotH PC animal 128 - bomb, burn, gas
    1 L Pigeon Bill: 1 KotH PC animal 54
@@ -2103,11 +2121,12 @@
    2 L Pillow Fight: 6** FG item fighter 102
    3 L Pilot Archer: 1 Archer PC vehicle 94
    5 L Pilot Script Jeff: 6** AD PC educated 128 - bomb, burn, punch
+   1 L Pimp Hat: 1 KotH item disguised 70
    4 L Pimp Hat: 6** KotH item disguised 98
-   2 L Pimp My Sleigh: 1 FT item musical 70
+   3 L Pimp My Sleigh: 1 FT item musical 70
    9 L Pimp My Sleigh: 6** FT item musical 98
    1 L Pimp Peter: 1 FG PC disguised 60
-   1 L Pimparoo: 1 FT item disguised 70
+   2 L Pimparoo: 1 FT item disguised 70
    1 L Pimparoo: 6** FT item disguised 98
    2 L Ping Pong Brian: 1 FG PC athletic 49
    2 L Pink Limo: 1 BB item rich 76
@@ -2120,19 +2139,19 @@
    5 L Pizzilla: 6** BB item animal 103
    1 L Placebo Effect: 1 Archer PC hyper 46
    3 L Placebo Effect: 6** Archer PC hyper 124 - bomb, burn, crippleall
-   4 L Planet Express Ship: 1 FT item vehicle 70
+   6 L Planet Express Ship: 1 FT item vehicle 70
   10 L Planet Express Ship: 6** FT item vehicle 98
   28 L Plasma Entity: 1 Archer item tech 84
    1 L Plasma Entity: 1** Archer item tech 106
   10 L Plasma Entity: 6** Archer item tech 116
-   2 L Plastic Bat Hank: 1 KotH PC armed 94
-   5 L Playing Cards: 1 FT item toy 80
+   3 L Plastic Bat Hank: 1 KotH PC armed 94
+   6 L Playing Cards: 1 FT item toy 80
    9 L Playing Cards: 6** FT item toy 112
    1 L Plops: 1 BB PC animal 63
   10 L Pointillism: 6** FG PC artistic 106 - bomb, heal, punch
    5 L Poison Pen: 1** Archer item armed 100
    4 L Poison Pen: 6** Archer item armed 108
-   2 L Poker Night Cheryl: 1 Archer PC toy 94
+   3 L Poker Night Cheryl: 1 Archer PC toy 94
   11 L Poker Night Cheryl: 6** Archer PC toy 128 - bunker, crippleall, hijack
    3 L Poker Winnings: 1 FT item rich 70
    9 L Poker Winnings: 6** FT item rich 98
@@ -2179,8 +2198,10 @@
    1 L Princess Little Piddles: 1 BB PC animal 60
    1 L Princess Little Piddles: 2* BB PC animal 81
   11 L Princess Little Piddles: 6** BB PC animal 117 - cheer, gas, leech
-   3 L Principal Lewis: 1 AD char educated 54
-  12 L Principal Lewis: 6** AD char educated 94
+   4 L Principal Lewis: 1 AD char educated 54
+   1 L Principal Lewis: 1* AD char educated 69
+   1 L Principal Lewis: 1** AD char educated 82
+  14 L Principal Lewis: 6** AD char educated 94
    2 L Principal Louise: 1 BB PC educated 52
    3 L Principal Moss: 1 KotH item educated 84
    5 L Principal Moss: 6** KotH item educated 116
@@ -2197,7 +2218,7 @@
    3 L Prize Car Louise: 6** BB PC vehicle 128 - bomb, bunker, healall
    7 L Pro-Pain!: 1 KotH item toy 70
    8 L Pro-Pain!: 6** KotH item toy 98
-   1 L Probot Artist Peggy: 1 KotH PC artistic 86
+   2 L Probot Artist Peggy: 1 KotH PC artistic 86
    6 L Prof Comedy: 6** FG PC educated 124 - crippleall, enlarge, heal
    3 L Professor Baxter: 1 AD item educated 70
   17 L Professor Farnsworth: 1 FT char educated 54
@@ -2205,7 +2226,7 @@
   18 L Professor Farnsworth: 6** FT char educated 94
    7 L Professor Lerner: 1 KotH item educated 70
    1 L Professor Lerner: 6** KotH item educated 98
-   4 L Professor Shpeekenshpell: 1 FT item educated 80
+   5 L Professor Shpeekenshpell: 1 FT item educated 80
    6 L Professor Shpeekenshpell: 6** FT item educated 112
    1 L Professor of Emerald Laboratory: 1 FT PC rich 58
    3 L Professor-Bender Swap: 6** FT PC educated 124 - bomb, cheerall, hijack
@@ -2228,6 +2249,7 @@
    1 L Public Art: 1 FT item artistic 75
    1 L Public Art: 2* FT item artistic 87
    7 L Public Art: 6** FT item artistic 106
+   1 L Puppet Master Frond: 1 BB PC toy 94
    1 L Purity Dads: 1 AD item armed 70
    5 L Purity Dads: 6** AD item armed 98
   13 L Purity Sword: 1 AD item armed 73
@@ -2245,7 +2267,7 @@
   14 L Quagmire: 6** FG char 94
    5 L Quahog College: 1 FG item educated 70
    9 L Quahog College: 6** FG item educated 98
-   6 L Quahog Community College: 1 FG item educated 70
+   7 L Quahog Community College: 1 FG item educated 70
    5 L Quahog Community College: 6** FG item educated 98
    3 L Quahog Martial Arts Academy: 1 FG item fighter 70
    9 L Quahog Martial Arts Academy: 6** FG item fighter 98
@@ -2260,7 +2282,7 @@
    1 L Quirky Turkey Zeke: 1 BB PC animal 94
   12 L Quirky Turkey Zeke: 6** BB PC animal 128 - backslap, crippleall, hijack
    3 L Quiz Machine Lois: 6** FG PC tech 128 - burn, payback, recover
-   4 L Rabbert Klein: 1 Archer item animal 76
+   5 L Rabbert Klein: 1 Archer item animal 76
    5 L Rabbert Klein: 6** Archer item animal 108
    5 L Rabid Dale: 6** KotH PC fighter 105 - bomb, craze, jab
    1 L Racing Star Ray: 1 Archer PC vehicle 94
@@ -2298,7 +2320,7 @@
    2 L Red Corn: 6** KotH item food 107
    4 L Red Ford Truck: 1 KotH item vehicle 70
    7 L Red Rodriguez 2 Real: 6** FT PC musical 107 - cheer, punch
-   1 L Red Shirt Blue Shirt: 1 FG item musical 70
+   2 L Red Shirt Blue Shirt: 1 FG item musical 70
   12 L Red Station Wagon: 1 FG item vehicle 70
    2 L Redneck Fight: 1 KotH PC drunk 94
    1 L Redneck Ray: 6** Archer PC armed 128 - boost, bunker, motivate
@@ -2306,7 +2328,7 @@
    3 L Reflection: 1 FG PC armed 91
    8 L Reflection: 6** FG PC armed 122 - heal, motivate, payback
    1 L Reflections: 1 BB item artistic 70
-   2 L Reluctant French Maid: 1 Archer PC disguised 94
+   3 L Reluctant French Maid: 1 Archer PC disguised 94
    4 L Reluctant French Maid: 6** Archer PC disguised 128 - bodyguard, gas, punch
    1 L Remote Cars Circuit Bob: 1 BB PC toy 71
    1 L Remote Cars Circuit Bob: 2* BB PC toy 88
@@ -2325,7 +2347,7 @@
    3 L Rex: 1 KotH item animal 70
    9 L Rex: 6** KotH item animal 98
    1 L Rich Dress Leela: 1 FT PC rich 72
-   6 L Rich Griffin Home: 1 FG item rich 76
+   7 L Rich Griffin Home: 1 FG item rich 76
    2 L Rich Griffin Home: 6** FG item rich 108
    1 L Ricky Spanish: 1 AD PC armed 94
    1 L Ricky Spanish: 6** AD PC armed 128 - gas, leech, payback
@@ -2373,8 +2395,8 @@
    1 L Roger: 1* AD char 66
    4 L Roger: 1** AD char 78
   15 L Roger: 6** AD char 94
-  24 L Rogu: 1 AD char 54
-  12 L Rogu: 6** AD char 94
+  28 L Rogu: 1 AD char 54
+  13 L Rogu: 6** AD char 94
    1 L Roller Derby: 6* AD item athletic 88
    3 L Roller Derby: 6** AD item athletic 98
    1 L Roller Disco Courtney: 1 BB item musical 70
@@ -2387,24 +2409,25 @@
    7 L Room For Improv-ment: 6** FG item artistic 101
    6 L Rope Toy: 1 FG item toy 79
    2 L Rope Toy: 6** FG item toy 107
-  23 L Rotten Slurm Teeth: 1 FT item hyper 76
+  24 L Rotten Slurm Teeth: 1 FT item hyper 76
    2 L Rotten Slurm Teeth: 6** FT item hyper 103
    9 L Royal Crown: 1 FT item rich 75
    7 L Royal Crown: 6** FT item rich 106
    1 L Rubber Knife Peggy: 1 KotH PC armed 90
   11 L Rubber Knife Peggy: 6** KotH PC armed 128 - bunker, hijack, motivate
    3 L Rubberneckers: 1 AD item musical 70
-   4 L Rudy's Cast: 1 BB item disguised 75
+   6 L Rudy's Cast: 1 BB item disguised 75
    3 L Rudy's Cast: 6** BB item disguised 106
    3 L Rumbledy-Hump Hat Leela: 1 FT PC toy 94
    8 L Rumbledy-Hump Toys: 1 FT item toy 75
    3 L Rumbledy-Hump Toys: 6** FT item toy 103
    2 L Rupert Recalls: 1 FG item toy 70
    9 L Rupert Recalls: 6** FG item toy 98
-   8 L Rusty: 1 AD item rich 70
+   9 L Rusty: 1 AD item rich 70
    1 L Rusty: 6** AD item rich 98
-   3 L Sacred Daggers: 1 AD item armed 70
+   4 L Sacred Daggers: 1 AD item armed 70
    4 L Sacred Daggers: 6** AD item armed 98
+   1 L Sacrificial Robot Goat: 1 FT item animal 70
    7 L Sacrificial Robot Goat: 6** FT item animal 98
    1 L Sad Ball: 1 KotH item athletic 75
    1 L Sad Ball: 1* KotH item athletic 87
@@ -2440,15 +2463,15 @@
    1 L Scenic Parking Spot: 1 AD item vehicle 84
    1 L Scenic Parking Spot: 1* AD item vehicle 94
    4 L Scenic Parking Spot: 6** AD item vehicle 116
-  15 L School Board Minh: 1 KotH item educated 75
+  16 L School Board Minh: 1 KotH item educated 75
    3 L School Board Minh: 6** KotH item educated 103
    3 L School Report Louise: 1 BB PC educated 94
    2 L School Soda: 6** KotH item hyper 112
    9 L School of Arts and Crafts: 6** AD item artistic 98
-   5 L Science Drinks: 1 FT item drunk 80
+   6 L Science Drinks: 1 FT item drunk 80
    8 L Science Drinks: 6** FT item drunk 112
    2 L Scientific Rivals: 6** FT PC fighter 102 - leech, payback, punch
-   4 L Screaming Black Dolphins: 1 FG item animal 80
+   5 L Screaming Black Dolphins: 1 FG item animal 80
    4 L Screaming Black Dolphins: 6** FG item animal 112
    1 L Screen Repairer: 1 BB PC educated 52
    1 L Screwdrive Chris: 1 FG PC armed 52
@@ -2457,10 +2480,10 @@
    2 L Scuba Krieger: 6** Archer PC athletic 128 - cripple, gas, leech
   20 L Sculptor Peter: 1 FG PC artistic 63
    4 L Sculptor Peter: 6** FG PC artistic 101 - craze, shield
-   4 L Seabreeze: 1 FG item animal 73
+   5 L Seabreeze: 1 FG item animal 73
    1 L Seabreeze: 6** FG item animal 104
    1 L Seafood Cheryl: 1 Archer PC food 94
-  13 L Seamus: 1 FG char armed 54
+  17 L Seamus: 1 FG char armed 54
   12 L Seamus: 6** FG char armed 94
    1 L Seaplane Linda: 6** BB PC hyper 128 - bunker, healall, hijack
    2 L Secret Beer Dale: 6** KotH PC drunk 116 - boost, bunker, recover
@@ -2468,8 +2491,8 @@
   12 L Self Defense Spray: 6** BB PC armed 128 - burn, crippleall, gas
    2 L Self Destruct: 6** Archer PC hyper 128 - burn, gas, punch
    1 L Self Portrait Kahn: 1 KotH PC artistic 94
-   1 L Self Portrait Kahn: 2* KotH PC artistic 106
-   3 L Sensei Ed's Karate Dojo: 1 KotH item fighter 70
+   1 L Self Portrait Kahn: 6** KotH PC artistic 128 - boost, jab, motivate
+   4 L Sensei Ed's Karate Dojo: 1 KotH item fighter 70
    1 L Sensei Ed's Karate Dojo: 6** KotH item fighter 98
    2 L Sentimental Bats: 1 FG item animal 72
    1 L Sentimental Bats: 2* FG item animal 85
@@ -2495,12 +2518,13 @@
    1 L Shapeshifter Disguise: 1 FT item disguised 80
    1 L Shapeshifter Disguise: 2* FT item disguised 93
    4 L Shapeshifter Disguise: 6** FT item disguised 112
+   1 L Sharkapult: 1 FT item armed 79
+   1 L Sharkapult: 1* FT item armed 87
    1 L Sharkapult: 6** FT item armed 107
    5 L Shaving Roosters: 6** Archer PC animal 128 - bunker, craze, hijack
    8 L Shelby: 6** BB item rich 98
    8 L Sheldon: 6** FG item animal 98
-   3 L Shelter Leader Bill: 1 KotH PC disguised 94
-   2 L Shelter Leader Bill: 6** KotH PC disguised 128 - bunker, healall, shieldall
+   3 L Shelter Leader Bill: 6** KotH PC disguised 128 - bunker, healall, shieldall
    1 L Sherlock Zoidberg: 6** FT PC disguised 106 - bunker, burn, hijack
    1 L Ship Armory: 1 FT item armed 70
    8 L Ship Armory: 6** FT item armed 98
@@ -2513,10 +2537,10 @@
    2 L Shopping Stan: 1 AD PC rich 94
    1 L Shower Curtain Gayle: 1 BB PC disguised 94
    1 L Shower Drunk Hayley: 1 AD PC drunk 78
-   3 L Shrimp Dress: 1 BB item disguised 70
+   4 L Shrimp Dress: 1 BB item disguised 70
    9 L Shrimp Dress: 6** BB item disguised 98
    5 L Shrimpy Shrimps: 6** BB item disguised 98
-  49 L Shrinking Machine: 1 FG item tech 70
+  50 L Shrinking Machine: 1 FG item tech 70
    1 L Shrinking Machine: 6** FG item tech 98
    9 L Shubot Theater: 6** FT item artistic 100
    6 L Shuttlecock Ring: 1 AD item athletic 70
@@ -2532,18 +2556,19 @@
    3 L Sir Calculon: 1 FT PC animal 94
    1 L Sir Calculon: 6** FT PC animal 128 - cheerall, enrage, leech
    1 L Skating Roger: 1 AD PC athletic 61
-   2 L Ski Mask: 1 KotH item disguised 70
+   3 L Ski Mask: 1 KotH item disguised 70
    9 L Ski Mask: 6** KotH item disguised 98
    3 L Ski Trip: 1 FT item athletic 84
    3 L Ski Trip: 6** FT item athletic 116
    8 L Skiing Leela: 6** FT PC athletic 104 - bomb, motivate, sturdy
    1 L Skiing Linda: 1 BB PC athletic 94
    1 L Skiing Zoidberg: 1 FT PC athletic 53
-   6 L Skipping: 1 BB item athletic 79
+   7 L Skipping: 1 BB item athletic 79
    2 L Skipping: 6** BB item athletic 107
   16 L Skydiving: 1 FG item athletic 75
    7 L Skydiving: 6** FG item athletic 103
    1 L Slap Fight Teddy: 1 BB PC fighter 91
+   1 L Slap Fighting Jimmy: 1 BB PC fighter 94
   11 L Slap Fighting Jimmy: 6** BB PC fighter 128 - bodyguard, enrage, healall
    1 L Sled Armor Gene: 1 BB PC armed 88
    9 L Sled Armor Gene: 6** BB PC armed 128 - bunker, craze, punch
@@ -2584,7 +2609,7 @@
    1 L Sneak Tackle Hank: 1 KotH PC fighter 72
    7 L Sniped Dolphin: 1 AD item animal 80
    5 L Sniped Dolphin: 6** AD item animal 112
-   5 L Snot Rocket: 1 AD item fighter 70
+   6 L Snot Rocket: 1 AD item fighter 70
    1 L Snot and Dreidal: 1 AD PC animal 71
    9 L Snot and Dreidal: 6** AD PC animal 115 - enlarge, heal, hijack
    2 L Snot's Mom's Mom Sauce: 1 AD PC food 94
@@ -2596,7 +2621,7 @@
    5 L Snow Truck: 1 Archer item vehicle 80
    4 L Snow Truck: 6** Archer item vehicle 112
    1 L Soccer Chris: 1 FG PC athletic 62
-   1 L Socks On Karate: 1 FG item fighter 76
+   3 L Socks On Karate: 1 FG item fighter 76
    8 L Socks On Karate: 6** FG item fighter 108
    2 L Soda Celebration: 1 BB item drunk 70
    4 L Soda Celebration: 6** BB item drunk 98
@@ -2630,9 +2655,10 @@
    4 L Spark Drug: 6** FT item hyper 106
    1 L Special Guitar Bobby: 6** KotH PC musical 122 - bodyguard, jab, shield
   41 L Spelvin's Pirate Virus: 1 Archer item tech 70
-   1 L Spies Like Mayor West: 1 FG PC educated 94
+   3 L Spies Like Mayor West: 1 FG PC educated 94
    4 L Spies Like Mayor West: 6** FG PC educated 128 - backslap, bomb, leech
    2 L Spirit Bird: 1 KotH PC animal 51
+   1 L Spirit: 1 FT item animal 70
    5 L Spirit: 6** FT item animal 98
    4 L Spitting Out Beer: 6** KotH PC drunk 124 - craze, jab, leech
   13 L Spitz: 1 AD item educated 70
@@ -2649,6 +2675,7 @@
    4 L Spring Break Shots: 6** AD item drunk 98
    1 L Spy Brian: 6** FG PC disguised 118 - cheer, heal, payback
    2 L Stabbing Farnsworth: 1 FT PC armed 91
+   1 L Stan's Haunted House: 1 AD item disguised 70
    1 L Stan's SUV: 1 AD item vehicle 70
   25 L Stan: 1 AD char armed 54
    6 L Stan: 1* AD char armed 69
@@ -2673,6 +2700,8 @@
    5 L Steve Bucks: 6** AD item rich 102
   45 L Steve Smith: 1 AD char 54
   12 L Steve Smith: 6** AD char 94
+   1 L Stewie Portrait: 1** FG item artistic 106
+   6 L Stewie Portrait: 6** FG item artistic 116
   21 L Stewie's Tricycle: 6** FG PC toy 111 - bodyguard, heal, payback
   30 L Stewie: 1 FG char 54
    1 L Stewie: 1* FG char 66
@@ -2689,7 +2718,7 @@
    1 L Stoned Loser Roger: 1 AD PC hyper 51
    1 L Stop Hittin' Yourself: 1 KotH item fighter 70
    1 L Stop Hittin' Yourself: 6** KotH item fighter 98
-   7 L Straight Pipe: 1 KotH item armed 76
+   8 L Straight Pipe: 1 KotH item armed 76
    5 L Straight Pipe: 6** KotH item armed 108
    3 L Strangled Turkey: 1 AD item food 84
    7 L Strangled Turkey: 6** AD item food 116
@@ -2706,7 +2735,7 @@
    1 L Study Session: 6** AD PC educated 128 - bodyguard, crippleall, gas
    1 L Stuffed Alligator: 1 Archer PC toy 90
    1 L Stuffed Alligator: 6** Archer PC toy 124 - jab, payback, punch
-  13 L Stuffington Academy: 1 AD item educated 70
+  14 L Stuffington Academy: 1 AD item educated 70
    1 L Stuffington Roger: 1 AD PC educated 66
    6 L Stuffington Roger: 6** AD PC educated 112 - burn, hijack, leech
    1 L Stuffington Steve: 1 AD PC educated 71
@@ -2729,15 +2758,15 @@
    1 L Suppressing Fire: 1 Archer PC armed 94
    4 L Surface Air Telegram: 1 FT item armed 70
    5 L Surface Air Telegram: 6** FT item armed 98
-  18 L Surface To Santa Launcher: 1 FT item armed 75
+  19 L Surface To Santa Launcher: 1 FT item armed 75
    3 L Surface To Santa Launcher: 6** FT item armed 103
    4 L Surprise Paperwork: 1 Archer item educated 84
    3 L Surveillance Mom: 1 FT PC educated 94
    2 L Surveillance Mom: 6** FT PC educated 128 - craze, crippleall, hijack
-   2 L Survival Crafter Hank: 1 KotH PC artistic 66
+   3 L Survival Crafter Hank: 1 KotH PC artistic 66
    5 L Swim Lesson: 6** FG PC athletic 117 - bodyguard, jab, shieldall
    1 L Swimmer Tina: 1 BB PC athletic 63
-   1 L Swing Dance Bobby: 1 KotH PC musical 81
+   2 L Swing Dance Bobby: 1 KotH PC musical 81
    2 L Swing Dance Luanne: 1 KotH PC musical 56
    1 L Swiss Smarts Malory: 1 Archer PC educated 94
    2 L Swiss Smarts Malory: 6** Archer PC educated 128 - burn, hijack, punch
@@ -2761,18 +2790,18 @@
    9 L Talking Toys: 6** FG item toy 102
    3 L Tammy on TV: 1 BB PC artistic 94
    4 L Tammy on TV: 6** BB PC artistic 128 - craze, crippleall, gas
-  23 L Tammy: 1 BB char 54
+  26 L Tammy: 1 BB char 54
    1 L Tammy: 1** BB char 82
   12 L Tammy: 6** BB char 94
    2 L Tattoo Parlor: 1 AD item artistic 70
    1 L Tattoo Parlor: 2* AD item artistic 80
    3 L Tattoo Parlor: 6** AD item artistic 98
    3 L Tattoo Stan: 1 AD PC artistic 51
-   3 L Tea Kettle Mountain: 1 KotH item artistic 72
+   5 L Tea Kettle Mountain: 1 KotH item artistic 72
    1 L Tea Kettle Mountain: 6** KotH item artistic 100
    1 L Tear Jerker Island: 1 AD item rich 73
    7 L Tear Jerker Island: 6** AD item rich 101
-   3 L Tear Jerker Jackpot: 1 AD item rich 80
+   4 L Tear Jerker Jackpot: 1 AD item rich 80
    1 L Tear Jerker Jackpot: 6** AD item rich 112
    1 L Teddy's Crush: 1 BB PC hyper 73
    1 L Teddy's Crush: 6** BB PC hyper 115 - boost, cheerall, enlarge
@@ -2791,39 +2820,42 @@
    1 L Tequila Roger: 1 AD PC drunk 41
    1 L Terrestrial Cycling: 1 FT item athletic 70
    7 L Terrestrial Cycling: 6** FT item athletic 98
-   2 L Tetris Phone: 1 FT item toy 76
-   1 L That's My Parfait: 1 BB item fighter 70
+   3 L Tetris Phone: 1 FT item toy 76
+   2 L That's My Parfait: 1 BB item fighter 70
    1 L The Bazooka Sharks: 1 AD item athletic 70
    8 L The Bazooka Sharks: 6** AD item athletic 98
    1 L The Billdozer: 1 KotH PC athletic/educated 58
    1 L The Billdozer: 2* KotH PC athletic/educated 79
+   1 L The Borax Kid: 1 FT item disguised 70
    9 L The Borax Kid: 6** FT item disguised 98
    3 L The Child Molestor: 6** BB PC food 128 - backslap, gas, recover
    1 L The Environmentalist: 6** Archer PC educated 128 - bomb, burn, heal
    1 L The Frond-inator: 1 BB PC hyper 94
-   5 L The Leg Room: 1 KotH item artistic 70
+   6 L The Leg Room: 1 KotH item artistic 70
   11 L The Panhandler Steakhouse: 1 KotH item food 70
    2 L The Power of Science: 1 Archer PC educated 94
    3 L The Power of Science: 6** Archer PC educated 128 - craze, payback, punch
    4 L The Sluggitive: 1 BB item toy 76
    9 L The Sluggitive: 6** BB item toy 108
   11 L The Smackerooni: 6** Archer PC artistic 128 - bodyguard, gas, motivate
-  41 L The Smelloscope: 1 FT item tech 79
+  42 L The Smelloscope: 1 FT item tech 79
    2 L The Smelloscope: 6** FT item tech 107
-   3 L The Stingers: 1 KotH item athletic 70
+   4 L The Stingers: 1 KotH item athletic 70
    8 L The Stingers: 6** KotH item athletic 98
    1 L The Thinker Ape: 6* FT PC artistic 84
   10 L The Thinker Ape: 6** FT PC artistic 104 - motivate, punch, sturdy
-   6 L The Wee Baby Seamus: 1 Archer item artistic 75
+   4 L The Wee Baby Seamus: 1 Archer item artistic 75
    9 L The Wee Baby Seamus: 6** Archer item artistic 106
    1 L The Wheel: 1 Archer PC toy 94
    5 L The Wheel: 6** Archer PC toy 128 - bodyguard, craze, crippleall
    6 L Theater Costumes: 1 BB item disguised 80
    1 L Theater Costumes: 6** BB item disguised 112
    7 L Theater Meg: 6** FG PC artistic 128 - craze, hijack, payback
-   4 L Theater: 1 BB item musical 71
+   5 L Theater: 1 BB item musical 71
    9 L Theater: 6** BB item musical 102
    2 L Theatre Review Leela: 1 FT PC drunk 90
+   1 L Theatrical Principal Lewis: 1 AD PC artistic 94
+   8 L Theatrical Principal Lewis: 6** AD PC artistic 128 - enrage, healall, payback
   20 L Theremin: 1 FT item musical 73
    5 L Theremin: 6** FT item musical 101
    3 L Thunder Cocktails: 1 FT item drunk 70
@@ -2834,7 +2866,7 @@
    2 L Thundergirl Handbook: 6** BB item educated 107
    3 L Tickling the Ivories: 6** FG PC musical 128 - backslap, craze, healall
    8 L Time Machine: 6** FG item tech 116
-   7 L Time Share Owner: 1 KotH item rich 79
+   8 L Time Share Owner: 1 KotH item rich 79
    3 L Time Share Owner: 6** KotH item rich 107
    1 L Time Traveler Francine: 1 AD PC tech 94
    2 L Time for Hard Liquor: 6** FT PC drunk 91 - craze, crippleall, motivate
@@ -2865,6 +2897,7 @@
    5 L Tom Landry Baseball Team: 6** KotH item athletic 98
    1 L Tom Landry Middle School: 1 KotH item educated 70
    9 L Tom Landry Middle School: 6** KotH item educated 98
+   7 L Tom Tucker: 1 FG char 54
    2 L Tony Gerbil: 1 FG PC animal 94
    2 L Tony Gerbil: 6** FG PC animal 128 - hijack
    4 L Too Many Meds: 6** KotH PC hyper 128 - bodyguard, craze, enrage
@@ -2899,22 +2932,22 @@
    1 L Toy Figurine Francine: 1 AD PC toy 94
   24 L Toy Keyboard: 1 AD item musical 75
    2 L Toy Keyboard: 6** AD item musical 103
-   2 L Toy Lawnmower: 1 FG item toy 80
+   3 L Toy Lawnmower: 1 FG item toy 80
    7 L Toy Lawnmower: 6** FG item toy 112
-   1 L Toy Meeting: 1 BB item toy 80
+   2 L Toy Meeting: 1 BB item toy 80
    1 L Toy Re-Enactment Fry: 1 FT PC toy 94
+   1 L Training Luanne: 1 KotH PC athletic 88
    8 L Training Luanne: 6** KotH PC athletic 124 - hijack, punch, shield
-  13 L Tranq Guns: 1 Archer item armed 84
-   7 L Tranq Guns: 6** Archer item armed 116
+  10 L Tranq Guns: 6** Archer item armed 116
    1 L Tranqued Ray: 6** Archer PC hyper 128 - leech, payback, sturdy
    2 L Tranquilized Dale: 1 KotH PC hyper 82
    6 L Translucidating Ink Polarizer: 1 FT item armed 76
    2 L Trapeze Bob: 1 BB PC athletic 57
    8 L Trapeze Bob: 6** BB PC athletic 108 - gas, hijack, payback
    1 L Trash Can Drunk: 1 KotH PC drunk 56
-   3 L Trash Cymbals: 1 AD item musical 76
+   4 L Trash Cymbals: 1 AD item musical 76
    2 L Trash Cymbals: 6** AD item musical 108
-   1 L Trash Spike Seamus: 6** FG PC armed 128 - healall, hijack, punch
+   5 L Trash Spike Seamus: 6** FG PC armed 128 - healall, hijack, punch
    1 L Traumatized Dale: 1 KotH PC armed/toy 94
    1 L Traumatized Dale: 6** KotH PC armed/toy 128 - cheer, payback, punch
    1 L Treacle Farnsworth: 1 FT PC drunk 94
@@ -2942,11 +2975,11 @@
    9 L Troubadour Jeff: 6** AD item musical 98
   41 L Trypp Trip Rating: 1 KotH item tech 70
    2 L Tuk Tuk: 6** Archer item vehicle 116
-   2 L Turin Jeff: 1 AD item musical 70
+   3 L Turin Jeff: 1 AD item musical 70
    8 L Turin Jeff: 6** AD item musical 98
    1 L Turkey Dunk Peter: 6** FG PC animal 116 - cripple, enlarge, payback
-  10 L Turkey Trot: 1 BB item athletic 70
-   5 L Turtleneck: 1 Archer item disguised 75
+  11 L Turkey Trot: 1 BB item athletic 70
+   6 L Turtleneck: 1 Archer item disguised 75
    1 L Turtleneck: 6** Archer item disguised 103
    2 L Tuxedo Bob: 1 BB PC rich 94
    3 L Tuxedo Bob: 6** BB PC rich 128 - bodyguard, bomb, punch
@@ -2961,7 +2994,7 @@
    2 L Underwear Biking: 6** BB item athletic 116
    8 L Unemployed Drinking: 1 AD item drunk 73
    1 L Unemployed Drinking: 6** AD item drunk 104
-   5 L Unfinished Mona Lisa: 1 FT item artistic 79
+   8 L Unfinished Mona Lisa: 1 FT item artistic 79
    2 L Unfinished Mona Lisa: 6** FT item artistic 107
    8 L Unlabeled Pills: 6** KotH item hyper 98
    1 L Unsharp Scissors Zapp: 1 FT PC armed 62
@@ -2979,10 +3012,9 @@
    6 L Vacation Chris: 6** FG PC drunk 116 - craze, enlarge, healall
    2 L Vacation Lois: 6** FG PC vehicle 128 - backslap, crippleall, hijack
    3 L Vanderhill: 1 AD PC rich 75
-   1 L Varnish Fumes: 1 KotH item hyper 84
-   1 L Varnish Fumes: 1* KotH item hyper 97
-   3 L Varnish Fumes: 6** KotH item hyper 116
+   4 L Varnish Fumes: 6** KotH item hyper 116
    1 L Vengeance Quagmire: 1 FG PC fighter 54
+   7 L Venus De Venus: 6** FT item artistic 116
    1 L Very Sloshed: 6** FT PC drunk 128 - bunker, cheer, punch
    3 L Vet Consortium: 1 KotH item animal 76
    1 L Vet Consortium: 2* KotH item animal 90
@@ -3001,9 +3033,9 @@
    1 L Viking Peter: 2* FG PC drunk 71
    6 L Viking Peter: 6** FG PC drunk 99 - bodyguard, craze, punch
    1 L Vincent Van Boomhauer: 1 KotH PC artistic 94
-   8 L Vinci Class: 1 FT item educated 79
+   9 L Vinci Class: 1 FT item educated 79
    2 L Vinci Class: 6** FT item educated 107
-  13 L Violent Eggs: 1 AD item fighter 75
+  14 L Violent Eggs: 1 AD item fighter 75
    2 L Violent Eggs: 6** AD item fighter 103
    1 L Violinist Peter: 6** FG PC musical 128 - leech, payback, shield
    1 L Viscount Carter: 1 FG PC disguised 94
@@ -3012,14 +3044,14 @@
    9 L Vitruvian Man: 6** FT item artistic 98
    4 L Vodka Beer: 1 FG item drunk 70
    9 L Vodka Beer: 6** FG item drunk 98
-   3 L Voodoo Twins: 1 BB item artistic 80
-   1 L Voodoo Twins: 6** BB item artistic 112
+   2 L Voodoo Twins: 1 BB item artistic 80
+   2 L Voodoo Twins: 6** BB item artistic 112
    2 L Wagstaff Library: 1 BB item educated 76
    3 L Wagstaff Library: 6** BB item educated 108
    2 L Wagstaff Whaler: 1 BB item disguised 70
    9 L Wagstaff Whaler: 6** BB item disguised 98
    1 L Walkie Talkie Teddy: 6** BB PC toy 128 - cheer, motivate, sturdy
-   2 L Walking Man Exhibit: 1 KotH item artistic 70
+   3 L Walking Man Exhibit: 1 KotH item artistic 70
    9 L Walking Man Exhibit: 6** KotH item artistic 98
    1 L Walkman Boomhauer: 1 KotH PC toy 65
    2 L Walkman Boomhauer: 6** KotH PC toy 110 - burn, enlarge, jab
@@ -3044,7 +3076,7 @@
    8 L Western Lewis: 6** AD item armed 98
    4 L Whack-A-Toe: 1 BB item toy 73
    4 L Whack-A-Toe: 6** BB item toy 104
-  29 L Whackamole Hammer: 1 BB item armed 75
+  30 L Whackamole Hammer: 1 BB item armed 75
    2 L Whackamole Hammer: 6** BB item armed 103
    1 L Whale Hunter Amy: 6** FT PC armed 101 - bomb, jab, punch
   17 L Wheel World: 1 BB item toy 73
@@ -3053,7 +3085,7 @@
    3 L Wheelie Mammoth: 6** BB item toy 102
    1 L Whiskey Bartender: 2* AD PC drunk 68
   12 L Whiskey Bartender: 6** AD PC drunk 95 - bodyguard, hijack, sturdy
-   1 L Whiskey Cotton: 1 KotH PC drunk 96
+   2 L Whiskey Cotton: 1 KotH PC drunk 96
    3 L White Talker Teddy: 6** BB PC disguised 128 - crippleall, enlarge, punch
    1 L Who's a Good Boy: 1 AD PC animal 84
    3 L Wicked Mom: 1 FT PC disguised 94
@@ -3131,7 +3163,7 @@
    5 L Zero Gravity Flight: 6** Archer PC athletic 128 - burn, enlarge, punch
    2 L Zinc Saucier: 1 FT PC food 94
    4 L Zinc Saucier: 6** FT PC food 128 - cheerall, healall, sturdy
-   1 L Zoot Suit: 1 AD item disguised 76
+   2 L Zoot Suit: 1 AD item disguised 76
    9 L Zoot Suit: 6** AD item disguised 108
    1 M 3004 Olympics: 2 FT item athletic 107
    1 M Abelard: 3** Archer item animal 141
@@ -3147,7 +3179,7 @@
    1 M Baghead: 4* FT item disguised 127
    1 M Barry Dylan: 7** Archer char 131
    1 M Barry Robinson: 7** AD char 131
-   1 M Beelzebot: 3* FT char tech 117
+   1 M Beelzebot: 1** FT char tech 122
    1 M Bender: 7** FT char 128
    1 M Beta House: 4* BB item educated 122
    1 M Big Mountain Fudge Cake: 4 KotH item musical 110
@@ -3162,11 +3194,11 @@
    1 M Bowling Team: 1* Archer item athletic 124
    1 M Box Wine: 4* AD item drunk 131
    1 M Boxing Ring: 7* KotH item fighter 136
-   1 M Brau Beer: 5* KotH item drunk 125
-   1 M Brett Bunson: 1** Archer item armed 137
+   1 M Brau Beer: 6* KotH item drunk 129
+   1 M Brett Bunson: 2** Archer item armed 139
    1 M Brian: 7** FG char animal 128
    1 M Bullock: 7** AD char 128
-   1 M Burgerboss: 1* BB item toy 119
+   1 M Burgerboss: 2* BB item toy 121
    1 M Burglar Karaoke: 3* FG item musical 134
    1 M Butterjunk Fighters: 1** FT item fighter 137
    1 M C.R.I.S.P.R.: 4 AD item tech 111
@@ -3190,7 +3222,7 @@
    1 M Clone Fight: 5* FT item fighter 128
    1 M Coffee Maker: 1 Archer item hyper 106
    1 M Coilette: 7 FT item athletic 118
-   1 M Coin Dive: 3* FG item rich 135
+   1 M Coin Dive: 4* FG item rich 137
    1 M Connie: 5** KotH char 130
    1 M Cotton: 7** KotH char 128
    1 M Cuddles: 2* AD item animal 123
@@ -3206,17 +3238,17 @@
    1 M Dragon Statue: 1* Archer item rich 123
    1 M Ecstatic Frond: 2* BB item hyper 121
    1 M Elzar's Fine Cuisine: 1 FT item food 106
-   1 M Escape!: 6 KotH item athletic 125
+   1 M Escape!: 1* KotH item athletic 130
    1 M Evil Monkey: 2* FG item animal 120
    1 M Exterminator Nancy: 2** KotH item armed 134
    1 M Fancy Ladies: 7 Archer item disguised 122
-   1 M Farm Toughness: 1* AD item athletic 119
-   1 M Fart School Jimmy Jr.: 4 BB item musical 112
+   1 M Farm Toughness: 2* AD item athletic 121
+   1 M Fart School Jimmy Jr.: 6 BB item musical 115
    1 M Fighter Pilot Slap Fight: 4* FG item fighter 126
    1 M Film Scissors: 4* BB item armed 125
    1 M Fine Wine Ida: 7* FG item drunk 133
-   1 M Flat Screen TV: 3* KotH item toy 128
-   1 M Floral Arrangement: 3* Archer item artistic 128
+   1 M Flat Screen TV: 4* KotH item toy 129
+   1 M Floral Arrangement: 4* Archer item artistic 129
    1 M Flu Shot: 3* FG item hyper 133
    1 M Food-O-Matic Martinis: 4* FT item drunk 126
    1 M Foodstalk: 7 BB item food 122
@@ -3227,12 +3259,13 @@
    1 M Gene: 7** BB char musical 128
    1 M Gold Francine Statue: 4* AD item rich 128
    1 M Golden Goose: 3* FG item disguised 122
+   1 M Golden Turd: 1 AD item rich 106
    1 M Golf Ball Escape: 2* BB item vehicle 122
-   1 M Graffiti Mural: 6 AD item artistic 115
+   1 M Graffiti Mural: 7 AD item artistic 117
    1 M Graffitier Lewis: 3* AD item artistic 126
    1 M Greebles: 1* Archer item food 125
    1 M Grunklebean: 7 AD item toy 121
-   1 M Gunter: 6 FT item animal 119
+   1 M Gunter: 7 FT item animal 123
    1 M Gym Equipment: 6* KotH item athletic 127
    1 M HR Dolphin: 2* Archer item toy 125
    1 M Hank: 7** KotH char 128
@@ -3240,14 +3273,15 @@
    1 M Heat Packing Priest: 4* KotH item armed 125
    1 M Hermes: 7** FT char 128
    1 M Hologram Happy Hour: 2* Archer item drunk 133
+   1 M Holographic Washington: 1 KotH item artistic 106
    1 M Home Sniper: 6* FG item armed 135
-   1 M Hooked On A Feline: 4* KotH item animal 123
+   1 M Hooked On A Feline: 5* KotH item animal 127
    1 M Hypnotoad: 7* FT item hyper 130
-   1 M In Your Face Mort!: 1* BB item fighter 125
+   1 M In Your Face Mort!: 2* BB item fighter 126
    1 M Jeff: 7** AD char 128
    1 M Jetski: 7 FG item vehicle 120
    1 M Jimmy Jr.: 7** BB char 128
-   1 M Jimmy Pesto: 5** BB char food 130
+   1 M Jimmy Pesto: 6** BB char food 131
    1 M Joe Swanson: 7** FG char 128
    1 M Jordan Cagan: 2* BB item artistic 125
    1 M Joseph Gribble: 7** KotH char 131
@@ -3274,13 +3308,13 @@
    1 M Malory Archer: 7** Archer char 131
    1 M Mayor West's Mansion: 4* FG item rich 126
    1 M Mayor West: 7** FG char 131
-   1 M McBurgertown: 7 FG item food 122
+   1 M McBurgertown: 1* FG item food 124
    1 M Meg: 7** FG char 128
    1 M Messy Fridge: 1* Archer item food 121
    1 M Mini Car Racing: 5* AD item toy 123
    1 M Miss Merkin: 4* BB item musical 127
    1 M Miss XXXMas: 3* BB item musical 128
-   1 M Molotovs: 1* Archer item armed 132
+   1 M Molotovs: 4* Archer item armed 137
    1 M Mom: 7** FT char 131
    1 M Money Briefcase: 2* Archer item rich 126
    1 M Mort: 7** BB char 131
@@ -3294,14 +3328,16 @@
    1 M Nibbler on the Roof: 5* FT item musical 128
    1 M Noir Archer Car: 6* Archer item vehicle 128
    1 M Old Timey Ship: 5* FT item vehicle 138
+   1 M Origami Cranes: 2 Archer item artistic 115
    1 M Oscar's Painting: 4* FG item artistic 125
    1 M Pam Poovey: 7** Archer char 128
    1 M Parking Lot: 2* KotH item vehicle 126
    1 M Peggy: 7** KotH char educated 128
-   1 M Peter Griffin: 1** FG char 124
+   1 M Peter Griffin: 2** FG char 124
    1 M Peter's Drawing: 3* FG item artistic 122
    1 M Peter: 7** FG char drunk 128
    1 M Pimp Hat: 7 KotH item disguised 118
+   1 M Pink Limo: 1 BB item rich 106
    1 M Pizza Overlord: 7 AD item food 121
    1 M Pizzilla: 2* BB item animal 125
    1 M Planet Express Ship: 3* FT item vehicle 122
@@ -3330,14 +3366,15 @@
    1 M Room for Improv-Ment: 6* FG item artistic 129
    1 M Rope Toy: 3* FG item toy 135
    1 M Rotten Slurm Teeth: 5* FT item hyper 130
-   1 M Rumbledy-Hump Toys: 1* FT item toy 125
+   1 M Rumbledy-Hump Toys: 2* FT item toy 126
    1 M Rupert Recalls: 6* FG item toy 127
    1 M Salad Shooter: 4* FT item armed 125
    1 M School Board Minh: 7 KotH item educated 122
-   1 M Scruffy Scruffington: 6** FT char 131
+   1 M Scruffy Scruffington: 7** FT char 131
    1 M Seamus Levine: 7** FG char armed 131
    1 M Sergeant Bosco: 1 BB item educated 106
    1 M Shane the Tiger: 2* Archer item animal 132
+   1 M Sharkapult: 7 FT item armed 127
    1 M Shelby: 5* BB item rich 127
    1 M Shrinking Machine: 7 FG item tech 116
    1 M Signature Cocktail: 3* AD item drunk 121
@@ -3366,12 +3403,13 @@
    1 M The Bazooka Sharks: 6* AD item athletic 131
    1 M The Drunken Clam: 2 FG item drunk 107
    1 M The Panhandler Steakhouse: 2* KotH item food 119
-   1 M The Smelloscope: 5* FT item tech 138
+   1 M The Smelloscope: 6* FT item tech 140
    1 M Theremin: 3* FT item musical 128
    1 M Thundergirl Handbook: 3* BB item educated 135
    1 M Time Share Owner: 2* KotH item rich 125
    1 M Tina: 7** BB char 128
    1 M Toilet Friend: 6* BB item toy 134
+   1 M Tom Tucker: 1* FG char 112
    1 M Toshi Yoshida: 7** AD char 131
    1 M Tour Bus: 3* BB item vehicle 128
    1 M Toy Keyboard: 1* AD item musical 123
@@ -3379,7 +3417,7 @@
    1 M Triple Mom Slap: 3 FT item fighter 111
    1 M Turtleneck: 4* Archer item disguised 129
    1 M Twin Jars: 6 BB item disguised 125
-   1 M Unfinished Mona Lisa: 6 FT item artistic 127
+   1 M Unfinished Mona Lisa: 2* FT item artistic 134
    1 M Universal Translator: 1 FT item tech 106
    1 M Vinci Class: 3* FT item educated 127
    1 M Violent Eggs: 7 AD item fighter 122
