@@ -17,14 +17,14 @@ fi
 for i in `seq 1 $count`
 do
   curl -s 'https://cb-live.synapsegames.com/api.php?message=useItem&user_id='$user_id \
-    --data 'password='$password_hash'&cost_type=2&item_id=200009&quantity=1' | jq . | tee o-epicstone | jq .new_units[].unit_id
+    -d 'password='$password_hash'&cost_type=2&item_id=200009&quantity=1' | jq . | tee o-epicstone  | jq .rewards.contents[0].id
+
 
   if [ `cat o-epicstone | jq .result` == "false" ] 
   then
     cat o-epicstone | jq .result_message[0]
   else 
-    unit_id=`cat o-epicstone | jq .new_units[].unit_id`
-    unit_id=`echo $unit_id | tr -d \"`
+    unit_id=`cat o-epicstone | jq -r .rewards.contents[0].id`
     key=unit_${unit_id}
     unit="${!key}"
     echo got $unit_id: $unit
