@@ -13,8 +13,8 @@
 #   only buy once near the ~500k coin cap instead of every iteration.
 #
 
-user_id=`grep user_id ~/.at_creds | cut -d= -f2`
-password_hash=`grep password_hash ~/.at_creds | cut -d= -f2`
+user_id=`grep user_id ~/.at_creds_sillyzombie | cut -d= -f2`
+password_hash=`grep password_hash ~/.at_creds_sillyzombie | cut -d= -f2`
 
 COST=3000
 ITEM=83

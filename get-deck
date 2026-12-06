@@ -3,15 +3,15 @@
 #
 
 ##
-## you need user_id and password hash; put them in a file ~/.at_creds
+## you need user_id and password hash; put them in a file ~/.at_creds_sillyzombie
 ##
-## $ cat ~/.at_creds
+## $ cat ~/.at_creds_sillyzombie
 ## user_id=53234
 ## password_hash=623452345
 ##
 
-user_id=`grep user_id ~/.at_creds | cut -d= -f2`
-password_hash=`grep password_hash ~/.at_creds | cut -d= -f2`
+user_id=`grep user_id ~/.at_creds_sillyzombie | cut -d= -f2`
+password_hash=`grep password_hash ~/.at_creds_sillyzombie | cut -d= -f2`
 
 out=units-w-levels
 
