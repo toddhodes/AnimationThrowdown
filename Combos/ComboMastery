@@ -177,6 +177,7 @@
 5 | Island Lacrosse | 5
 5 | Jacuzzi Drinks Hank
 5 | Jazz hands
+5 | Jentleman Jessie's
 5 | Jericho
 5 | Jermaine
 5 | Jetpack Kick Leela
@@ -419,7 +420,6 @@
 4 | Hot Cocoa Louise | 25
 4 | Hottyz Luanne
 4 | Ira | 20
-4 | Jentleman Jessie's
 4 | Knifelight
 4 | Knight Louise | 30
 4 | Knitting Peter | 5
@@ -565,7 +565,7 @@
 2 | Balloon Sniper | 5
 2 | Banquet Seamus
 2 | Baseball Beers
-2 | Bed and Breakfast | 100
+2 | Bed and Breakfast | 75
 2 | Beer Bottle Toast
 2 | Bender's Clowns | 5
 2 | Bender's Weapons | 10
@@ -975,12 +975,14 @@
 0 | Texting Addict Stan | 5
 0 | Soccer Chris | 5
 0 | River Burned | 5
+0 | Painter Francine | 5
 0 | Nun Linda | 5
 0 | Jungle Machete | 5
 0 | Hawk and Chick | 5
 0 | Frank the Snake | 5
 0 | Elegant Dinner Cheryl | 5
 0 | Delivery Marmoset | 5
+0 | Dale to the Rescue | 5
 0 | Clobberella | 5
 0 | Beta Beer Chug | 5
 0 | Baseball Bobby | 5
@@ -988,4 +990,4 @@
 0 | Art Student | 5
 0 | ADD Luanne | 5
 0 | 71 Ounce Beef Bobby | 5
-3600 | Mastery Stone
+11600 | Mastery Stone
