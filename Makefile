@@ -1,4 +1,4 @@
-.PHONY: all cards deck gen_cards gen_cm cm clean
+.PHONY: all cards deck gen_cards gen_cm cm clean d
 export TIMEFORMAT=.	%Rs real
 export LC_ALL = C
 
@@ -21,6 +21,8 @@ gen_cm:
 
 cm: cards deck gen_cm
 
+d:
+	./diff-report.sh
 diff:
 	git diff Decks/CARDS | grep ^\\+
 

@@ -8,6 +8,8 @@
 #   - PCs newly maxed (x0 -> x1) or with more maxed copies (x1 -> x5), with their CM level
 #   - maxable PCs: unmaxed copies now add up to one more fusable maxed copy (4 base copies each)
 #   - items / chars newly maxed or with more maxed copies
+#   The PC and item/char sections follow the Decks/CARDS column order: name, show, type, BGE,
+#   power at max.
 #   - CM level changes, with BGE
 #   - BGE groups: BGEs with >= N notable changes (newly maxed cards of any type, cards gaining
 #     >= M maxed copies, CM bumps)
@@ -41,7 +43,7 @@ git show "$base:Combos/ComboMastery" > "$tmp/old-cm" || exit 1
 
 LC_ALL=C awk -v min_group="$min_group" -v min_gain="$min_gain" -v base="$base" '
 # Parse a Decks/CARDS line: "<count> <rarity> <name>: <rank> <show> <type> [<bge>] [<power>] [- skills]"
-function parse_card(line, which,    cnt, rar, rest, after, f, n, name, rank, bge, top) {
+function parse_card(line, which,    cnt, rar, rest, after, f, n, name, rank, bge, top, pw) {
     n = split(line, f, " ")
     cnt = f[1] + 0
     rar = f[2]
@@ -58,8 +60,11 @@ function parse_card(line, which,    cnt, rar, rest, after, f, n, name, rank, bge
         type[name] = f[3]; show[name] = f[2]; bges[name] = bge; rarity[name] = rar
     }
     top = (rar == "E") ? "5**" : (rar == "M") ? "7**" : "6**"
+    pw = (bge != "-") ? f[5] : f[4]
     if (rank == top) {
         if (which == "old") old_max[name] += cnt; else new_max[name] += cnt
+        # power at max, e.g. 116 for a top item, 128 for a top PC
+        if (pw ~ /^[0-9]+$/ && pw + 0 > maxpow[name] + 0) maxpow[name] = pw + 0
     } else {
         # unmaxed copies, in base copies: fusing 2 of a tier makes 1 of the next, so a
         # plain copy is 1, a * copy 2, a ** copy 4, and a maxed card takes 4
@@ -89,7 +94,10 @@ FILENAME == ARGV[2] { parse_card($0, "new"); next }
 FILENAME == ARGV[3] { parse_cm($0, "old"); next }
 FILENAME == ARGV[4] { parse_cm($0, "new"); next }
 # cards-w-id-and-rarity: "<id> <rarity> <name>"
-FILENAME == ARGV[5] { id = $1; $1 = ""; $2 = ""; sub(/^ +/, ""); id_name[id] = $0; next }
+FILENAME == ARGV[5] {
+    id = $1; id_rar[id] = substr("CRELM", $2, 1)
+    $1 = ""; $2 = ""; sub(/^ +/, ""); id_name[id] = $0; next
+}
 # cards-w-meta: "<id> <show> <type> [<bge>]", used for the BGE of combos not in Decks/CARDS
 FILENAME == ARGV[6] {
     if (!($1 in id_name) || $4 == "") next
@@ -97,6 +105,21 @@ FILENAME == ARGV[6] {
     # a combo can share its name with an item; prefer the PC entry
     if (!(nm in meta_bge) || $3 == "PC") meta_bge[nm] = $4
     next
+}
+# cards-w-power: "<id> <level> <power>", the max power of cards with no maxed copy yet
+FILENAME == ARGV[7] {
+    if (!($1 in id_name)) next
+    k = id_name[$1] SUBSEP id_rar[$1]
+    if ($3 + 0 > dbpow[k] + 0) dbpow[k] = $3 + 0
+    next
+}
+
+# power at max: from a maxed copy in Decks/CARDS, else the card data
+function power_of(name,    k) {
+    if (name in maxpow) return maxpow[name]
+    k = name SUBSEP rarity[name]
+    if (k in dbpow) return dbpow[k]
+    return "?"
 }
 
 function bge_of(name) {
@@ -131,6 +154,8 @@ function group_report(    nm, b, parts, k, n) {
 function header(s) { printf "\n== %s ==\n", s }
 
 END {
+    # card sections: sorted by name, like Decks/CARDS
+    bycard = "sort"
     # ---- totals ----
     for (nm in names) {
         if (type[nm] != "PC") continue
@@ -153,7 +178,7 @@ END {
     cnt = 0
     for (nm in names) {
         if (type[nm] == "PC" && new_max[nm] > old_max[nm]) {
-            printf "  %-34s %-6s %-20s x%d -> x%d  %s\n", nm, show[nm], bges[nm], old_max[nm], new_max[nm], cm_str(nm) | "sort"
+            printf "  %-34s %-6s %-5s %-20s %3s  x%d -> x%d  %s\n", nm, show[nm], type[nm], bges[nm], power_of(nm), old_max[nm], new_max[nm], cm_str(nm) | bycard
             if (old_max[nm] == 0)
                 add_change(nm, "newly maxed PC")
             else if (new_max[nm] - old_max[nm] >= min_gain + 0)
@@ -161,7 +186,7 @@ END {
             cnt++
         }
     }
-    close("sort")
+    close(bycard)
     if (!cnt) print "  (none)"
 
     # PCs with enough unmaxed copies to fuse one more maxed copy than before
@@ -171,20 +196,20 @@ END {
         if (type[nm] != "PC") continue
         om = int(old_units[nm] / 4); nmx = int(new_units[nm] / 4)
         if (nmx > om) {
-            printf "  %-34s %-6s %-20s can max %d (have %s)  maxed x%d  %s\n", nm, show[nm], bges[nm], nmx, \
-                unmaxed[nm], new_max[nm], cm_str(nm) | "sort"
+            printf "  %-34s %-6s %-5s %-20s %3s  can max %d (have %s)  maxed x%d  %s\n", nm, show[nm], type[nm], bges[nm], power_of(nm), nmx, \
+                unmaxed[nm], new_max[nm], cm_str(nm) | bycard
             add_change(nm, "maxable x" nmx)
             cnt++
         }
     }
-    close("sort")
+    close(bycard)
     if (!cnt) print "  (none)"
 
     header("Items/Chars")
     cnt = 0
     for (nm in names) {
         if (type[nm] != "PC" && new_max[nm] > old_max[nm]) {
-            printf "  %-34s %-6s %-5s %-20s x%d -> x%d\n", nm, show[nm], type[nm], bges[nm], old_max[nm], new_max[nm] | "sort"
+            printf "  %-34s %-6s %-5s %-20s %3s  x%d -> x%d\n", nm, show[nm], type[nm], bges[nm], power_of(nm), old_max[nm], new_max[nm] | bycard
             if (old_max[nm] == 0)
                 add_change(nm, "newly maxed " type[nm])
             else if (new_max[nm] - old_max[nm] >= min_gain + 0)
@@ -192,7 +217,7 @@ END {
             cnt++
         }
     }
-    close("sort")
+    close(bycard)
     if (!cnt) print "  (none)"
 
     # ---- CM changes ----
@@ -235,4 +260,5 @@ END {
 }
 ' "$tmp/old-cards" Decks/CARDS "$tmp/old-cm" Combos/ComboMastery \
     "$(test -f cards-w-id-and-rarity && echo cards-w-id-and-rarity || echo /dev/null)" \
-    "$(test -f cards-w-meta && echo cards-w-meta || echo /dev/null)"
+    "$(test -f cards-w-meta && echo cards-w-meta || echo /dev/null)" \
+    "$(test -f cards-w-power && echo cards-w-power || echo /dev/null)"
