@@ -5,24 +5,26 @@
 #
 # Reports:
 #   - totals: distinct maxed PCs, maxed PC copies, CM levels, CM 5 combos (before -> after)
-#   - newly maxed PCs (0 maxed copies before), with their CM level
+#   - PCs newly maxed (x0 -> x1) or with more maxed copies (x1 -> x5), with their CM level
+#   - items / chars newly maxed or with more maxed copies
 #   - CM level changes, with BGE
-#   - BGE groups: BGEs with >= N notable changes (newly maxed cards of any type, CM bumps)
+#   - BGE groups: BGEs with >= N notable changes (newly maxed cards of any type, cards gaining
+#     >= M maxed copies, CM bumps)
 #
 # "Maxed" means the top rank for the rarity: E 5**, L 6**, M 7**.
 #
-# usage: ./diff-report.sh [-n min-group-size] [-a] [base-ref]
+# usage: ./diff-report.sh [-n min-group-size] [-m min-copy-gain] [base-ref]
 #   -n N   minimum number of changes for a BGE to show as a group (default 3)
-#   -a     also list PCs that gained extra maxed copies
+#   -m M   minimum gain in maxed copies of a card for it to count toward a BGE group (default 2)
 #
 
 min_group=3
-show_extra=false
-while getopts "n:a" opt; do
+min_gain=2
+while getopts "n:m:" opt; do
     case $opt in
         n) min_group=$OPTARG ;;
-        a) show_extra=true ;;
-        *) echo "usage: $0 [-n min-group-size] [-a] [base-ref]" >&2; exit 1 ;;
+        m) min_gain=$OPTARG ;;
+        *) echo "usage: $0 [-n min-group-size] [-m min-copy-gain] [base-ref]" >&2; exit 1 ;;
     esac
 done
 shift $((OPTIND - 1))
@@ -36,7 +38,7 @@ trap 'rm -rf "$tmp"' EXIT
 git show "$base:Decks/CARDS" > "$tmp/old-cards" || exit 1
 git show "$base:Combos/ComboMastery" > "$tmp/old-cm" || exit 1
 
-LC_ALL=C awk -v min_group="$min_group" -v show_extra="$show_extra" -v base="$base" '
+LC_ALL=C awk -v min_group="$min_group" -v min_gain="$min_gain" -v base="$base" '
 # Parse a Decks/CARDS line: "<count> <rarity> <name>: <rank> <show> <type> [<bge>] [<power>] [- skills]"
 function parse_card(line, which,    cnt, rar, rest, after, f, n, name, rank, bge, top) {
     n = split(line, f, " ")
@@ -136,47 +138,39 @@ END {
     header("Totals (before -> after)")
     printf "  maxed PCs (distinct):  %4d -> %4d  (%+d)\n", o_pcs, n_pcs, n_pcs - o_pcs
     printf "  maxed PC copies:       %4d -> %4d  (%+d)\n", o_copies, n_copies, n_copies - o_copies
-    printf "  CM levels (sum):       %4d -> %4d  (%+d)\n", o_lvls, n_lvls, n_lvls - o_lvls
     printf "  CM 5 combos:           %4d -> %4d  (%+d)\n", o_cm5, n_cm5, n_cm5 - o_cm5
-    printf "  mastery stones (sum):  %4d -> %4d  (%+d)\n", o_st, n_st, n_st - o_st
 
     # ---- newly maxed cards ----
-    header("Newly maxed PCs")
+    # both newly maxed (x0 -> xN) and more maxed copies (x1 -> x8)
+    header("PCs")
     cnt = 0
     for (nm in names) {
-        if (new_max[nm] > 0 && old_max[nm] == 0 && type[nm] == "PC") {
-            printf "  %-34s %-6s %-20s x%d  %s\n", nm, show[nm], bges[nm], new_max[nm], cm_str(nm) | "sort"
-            add_change(nm, "newly maxed PC")
+        if (type[nm] == "PC" && new_max[nm] > old_max[nm]) {
+            printf "  %-34s %-6s %-20s x%d -> x%d  %s\n", nm, show[nm], bges[nm], old_max[nm], new_max[nm], cm_str(nm) | "sort"
+            if (old_max[nm] == 0)
+                add_change(nm, "newly maxed PC")
+            else if (new_max[nm] - old_max[nm] >= min_gain + 0)
+                add_change(nm, "maxed x" old_max[nm] " -> x" new_max[nm])
             cnt++
         }
     }
     close("sort")
     if (!cnt) print "  (none)"
 
-    header("Newly maxed items / chars")
+    header("Items/Chars")
     cnt = 0
     for (nm in names) {
-        if (new_max[nm] > 0 && old_max[nm] == 0 && type[nm] != "PC") {
-            printf "  %-34s %-6s %-5s %-20s x%d\n", nm, show[nm], type[nm], bges[nm], new_max[nm] | "sort"
-            add_change(nm, "newly maxed " type[nm])
+        if (type[nm] != "PC" && new_max[nm] > old_max[nm]) {
+            printf "  %-34s %-6s %-5s %-20s x%d -> x%d\n", nm, show[nm], type[nm], bges[nm], old_max[nm], new_max[nm] | "sort"
+            if (old_max[nm] == 0)
+                add_change(nm, "newly maxed " type[nm])
+            else if (new_max[nm] - old_max[nm] >= min_gain + 0)
+                add_change(nm, "maxed x" old_max[nm] " -> x" new_max[nm])
             cnt++
         }
     }
     close("sort")
     if (!cnt) print "  (none)"
-
-    if (show_extra == "true") {
-        header("PCs with more maxed copies")
-        cnt = 0
-        for (nm in names) {
-            if (type[nm] == "PC" && old_max[nm] > 0 && new_max[nm] > old_max[nm]) {
-                printf "  %-34s %-6s %-20s x%d -> x%d  %s\n", nm, show[nm], bges[nm], old_max[nm], new_max[nm], cm_str(nm) | "sort"
-                cnt++
-            }
-        }
-        close("sort")
-        if (!cnt) print "  (none)"
-    }
 
     # ---- CM changes ----
     header("CM level changes")
