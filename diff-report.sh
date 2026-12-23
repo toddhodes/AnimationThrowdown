@@ -6,6 +6,7 @@
 # Reports:
 #   - totals: distinct maxed PCs, maxed PC copies, CM levels, CM 5 combos (before -> after)
 #   - PCs newly maxed (x0 -> x1) or with more maxed copies (x1 -> x5), with their CM level
+#   - maxable PCs: unmaxed copies now add up to one more fusable maxed copy (4 base copies each)
 #   - items / chars newly maxed or with more maxed copies
 #   - CM level changes, with BGE
 #   - BGE groups: BGEs with >= N notable changes (newly maxed cards of any type, cards gaining
@@ -59,6 +60,12 @@ function parse_card(line, which,    cnt, rar, rest, after, f, n, name, rank, bge
     top = (rar == "E") ? "5**" : (rar == "M") ? "7**" : "6**"
     if (rank == top) {
         if (which == "old") old_max[name] += cnt; else new_max[name] += cnt
+    } else {
+        # unmaxed copies, in base copies: fusing 2 of a tier makes 1 of the next, so a
+        # plain copy is 1, a * copy 2, a ** copy 4, and a maxed card takes 4
+        w = (rank ~ /\*\*$/) ? 4 : (rank ~ /\*$/) ? 2 : 1
+        if (which == "old") old_units[name] += cnt * w; else new_units[name] += cnt * w
+        if (which == "new") unmaxed[name] = unmaxed[name] (unmaxed[name] == "" ? "" : " ") cnt "x" rank
     }
     names[name] = 1
 }
@@ -151,6 +158,22 @@ END {
                 add_change(nm, "newly maxed PC")
             else if (new_max[nm] - old_max[nm] >= min_gain + 0)
                 add_change(nm, "maxed x" old_max[nm] " -> x" new_max[nm])
+            cnt++
+        }
+    }
+    close("sort")
+    if (!cnt) print "  (none)"
+
+    # PCs with enough unmaxed copies to fuse one more maxed copy than before
+    header("Maxable PCs")
+    cnt = 0
+    for (nm in names) {
+        if (type[nm] != "PC") continue
+        om = int(old_units[nm] / 4); nmx = int(new_units[nm] / 4)
+        if (nmx > om) {
+            printf "  %-34s %-6s %-20s can max %d (have %s)  maxed x%d  %s\n", nm, show[nm], bges[nm], nmx, \
+                unmaxed[nm], new_max[nm], cm_str(nm) | "sort"
+            add_change(nm, "maxable x" nmx)
             cnt++
         }
     }
