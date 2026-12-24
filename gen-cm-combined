@@ -2,11 +2,12 @@
 #
 #
 
-sort -t'|' -k2 Combos/ComboMasteryLevels | sed 's/ $//' > /tmp/sorted_cml
-sort -t'|' -k2 Combos/ComboMasteryTokens | sed 's/ $//' > /tmp/sorted_cmt
+mkdir -p o
+sort -t'|' -k2 o/ComboMasteryLevels | sed 's/ $//' > o/sorted_cml
+sort -t'|' -k2 o/ComboMasteryTokens | sed 's/ $//' > o/sorted_cmt
 
 ## this gets the ones with a level
-join -t'|' -1 2 -2 2 -a 1 -o 1.1,1.2,2.1 /tmp/sorted_cml /tmp/sorted_cmt \
+join -t'|' -1 2 -2 2 -a 1 -o 1.1,1.2,2.1 o/sorted_cml o/sorted_cmt \
    | awk -F'|' '{print $1 " | " $2 " | " $3}' \
    | sed 's/[[:space:]]*|[[:space:]]*/ | /g' \
    | sed 's/ $//' \
@@ -14,7 +15,7 @@ join -t'|' -1 2 -2 2 -a 1 -o 1.1,1.2,2.1 /tmp/sorted_cml /tmp/sorted_cmt \
    | sort -r -s -k1,1
 
 ## this gets the ones with no cm level
-join -t '|' -o 2.2,2.1 -v 2 -1 2 -2 2 /tmp/sorted_cml /tmp/sorted_cmt \
+join -t '|' -o 2.2,2.1 -v 2 -1 2 -2 2 o/sorted_cml o/sorted_cmt \
    | sed 's/|/ | /' \
    | sed 's/ $//' \
    | sort -t'|' -k2 -nr \
@@ -23,15 +24,15 @@ join -t '|' -o 2.2,2.1 -v 2 -1 2 -2 2 /tmp/sorted_cml /tmp/sorted_cmt \
    | sort -t'|' -k3 -nr \
 
 ## and finally we get stones
-grep --colour=never 'Mastery Stone' Combos/ComboMasteryTokens || true
+grep --colour=never 'Mastery Stone' o/ComboMasteryTokens || true
 
 
 
 exit
 
 join -t '|' -o 1.1,1.2,2.1 -a 1 -1 2 -2 2 \
-   <(sort -t'|' -k2 Combos/ComboMasteryLevels) \
-   <(cat Combos/ComboMasteryTokens | sed $'s/\t/ |/' | sort -t'|' -k2) \
+   <(sort -t'|' -k2 o/ComboMasteryLevels) \
+   <(cat o/ComboMasteryTokens | sed $'s/\t/ |/' | sort -t'|' -k2) \
    | sed 's/ | /|/' \
    | sort -t'|' -k2 \
    | sed 's/|/ | /g' \
@@ -40,8 +41,8 @@ join -t '|' -o 1.1,1.2,2.1 -a 1 -1 2 -2 2 \
    | sort -r -s -k1,1
 
 join -t '|' -o 2.2,2.1 -v 2 -1 2 -2 2 \
-   <(sort -t'|' -k2 Combos/ComboMasteryLevels) \
-   <(cat Combos/ComboMasteryTokens | sed $'s/\t/ |/' | sort -t'|' -k2) \
+   <(sort -t'|' -k2 o/ComboMasteryLevels) \
+   <(cat o/ComboMasteryTokens | sed $'s/\t/ |/' | sort -t'|' -k2) \
    | sed 's/|/ | /' \
    | sed 's/ $//' \
    | sort -t'|' -k2 -nr \

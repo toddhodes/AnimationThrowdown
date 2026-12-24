@@ -93,12 +93,12 @@ FILENAME == ARGV[1] { parse_card($0, "old"); next }
 FILENAME == ARGV[2] { parse_card($0, "new"); next }
 FILENAME == ARGV[3] { parse_cm($0, "old"); next }
 FILENAME == ARGV[4] { parse_cm($0, "new"); next }
-# cards-w-id-and-rarity: "<id> <rarity> <name>"
+# o/cards-w-id-and-rarity: "<id> <rarity> <name>"
 FILENAME == ARGV[5] {
     id = $1; id_rar[id] = substr("CRELM", $2, 1)
     $1 = ""; $2 = ""; sub(/^ +/, ""); id_name[id] = $0; next
 }
-# cards-w-meta: "<id> <show> <type> [<bge>]", used for the BGE of combos not in Decks/CARDS
+# o/cards-w-meta: "<id> <show> <type> [<bge>]", used for the BGE of combos not in Decks/CARDS
 FILENAME == ARGV[6] {
     if (!($1 in id_name) || $4 == "") next
     nm = id_name[$1]
@@ -106,7 +106,7 @@ FILENAME == ARGV[6] {
     if (!(nm in meta_bge) || $3 == "PC") meta_bge[nm] = $4
     next
 }
-# cards-w-power: "<id> <level> <power>", the max power of cards with no maxed copy yet
+# o/cards-w-power: "<id> <level> <power>", the max power of cards with no maxed copy yet
 FILENAME == ARGV[7] {
     if (!($1 in id_name)) next
     k = id_name[$1] SUBSEP id_rar[$1]
@@ -259,6 +259,6 @@ END {
     if (!cnt) print "  (none)"
 }
 ' "$tmp/old-cards" Decks/CARDS "$tmp/old-cm" Combos/ComboMastery \
-    "$(test -f cards-w-id-and-rarity && echo cards-w-id-and-rarity || echo /dev/null)" \
-    "$(test -f cards-w-meta && echo cards-w-meta || echo /dev/null)" \
-    "$(test -f cards-w-power && echo cards-w-power || echo /dev/null)"
+    "$(test -f o/cards-w-id-and-rarity && echo o/cards-w-id-and-rarity || echo /dev/null)" \
+    "$(test -f o/cards-w-meta && echo o/cards-w-meta || echo /dev/null)" \
+    "$(test -f o/cards-w-power && echo o/cards-w-power || echo /dev/null)"

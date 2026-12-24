@@ -35,7 +35,7 @@ do
   for j in `seq 1 $((energy/fights))`
   do
     ./arena-fight5.sh 1 ${fights}
-    sfc=`jq .pvp_data.rating < o-auto_battle`
+    sfc=`jq .pvp_data.rating < o/auto_battle`
     echo "new sfc: $sfc"
     if [[ $sfc > $min ]]
     then

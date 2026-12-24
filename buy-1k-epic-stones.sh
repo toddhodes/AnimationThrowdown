@@ -1,14 +1,15 @@
 
 user_id=`grep user_id ~/.at_creds | cut -d= -f2`
 password_hash=`grep password_hash ~/.at_creds | cut -d= -f2`
+mkdir -p o
 
 case "$1" in
 "") count=1 ;;
 *) count=$1 ;;
 esac
 
-if [ -f vars ]; then
-  source vars
+if [ -f o/vars ]; then
+  source o/vars
 else
   echo "ERROR: run make first, we need the card definitions"
   exit
@@ -17,14 +18,14 @@ fi
 for i in `seq 1 $count`
 do
   curl -s 'https://cb-live.synapsegames.com/api.php?message=useItem&user_id='$user_id \
-    -d 'password='$password_hash'&cost_type=2&item_id=200009&quantity=1' | jq . | tee o-epicstone  | jq .rewards.contents[0].id
+    -d 'password='$password_hash'&cost_type=2&item_id=200009&quantity=1' | jq . | tee o/epicstone  | jq .rewards.contents[0].id
 
 
-  if [ `cat o-epicstone | jq .result` == "false" ] 
+  if [ `cat o/epicstone | jq .result` == "false" ] 
   then
-    cat o-epicstone | jq .result_message[0]
+    cat o/epicstone | jq .result_message[0]
   else 
-    unit_id=`cat o-epicstone | jq -r .rewards.contents[0].id`
+    unit_id=`cat o/epicstone | jq -r .rewards.contents[0].id`
     key=unit_${unit_id}
     unit="${!key}"
     echo got $unit_id: $unit

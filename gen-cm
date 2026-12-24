@@ -2,7 +2,7 @@
 #
 #
 
-for i in `cat ids-with-cm`
+for i in `cat o/ids-with-cm`
 do
 
   ## 15001-3
@@ -10,7 +10,7 @@ do
   unit=${i%%-*}
   cm=${i#*-}
 
-  unit=`egrep ^$unit cards-w-id-and-rarity | head -1`
+  unit=`egrep ^$unit o/cards-w-id-and-rarity | head -1`
 
   ## 10003 2 Toad Licking
 

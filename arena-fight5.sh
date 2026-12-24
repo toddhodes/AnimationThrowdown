@@ -1,6 +1,7 @@
 
 user_id=`grep user_id ~/.at_creds | cut -d= -f2`
 password_hash=`grep password_hash ~/.at_creds | cut -d= -f2`
+mkdir -p o
 
 case "$1" in
 "") echo "$0 <count>" ; exit ;;
@@ -16,5 +17,5 @@ for i in `seq 1 $count`
 do
   curl -s -m 19 'https://cb-live.synapsegames.com/api.php?message=startHuntingBattle&user_id='$user_id \
     --data 'password='$password_hash'&auto_battle='$auto_battle'&target_user_id=0' \
-     | jq . | tee o-auto_battle | jq ".battle_data.results[] | .opponent.name,.winner" | paste - -
+     | jq . | tee o/auto_battle | jq ".battle_data.results[] | .opponent.name,.winner" | paste - -
 done

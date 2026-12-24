@@ -15,6 +15,7 @@
 
 user_id=`grep user_id ~/.at_creds | cut -d= -f2`
 password_hash=`grep password_hash ~/.at_creds | cut -d= -f2`
+mkdir -p o
 
 COST=3000
 ITEM=83
@@ -53,7 +54,7 @@ while [ $remaining -gt 0 ]; do
   result=$(curl -s 'https://cb-live.synapsegames.com/api.php?message=buyStoreItem&user_id='$user_id \
     --data 'password='$password_hash'&item_id='$ITEM'&quantity='$qty'&cost_type=2&expected_cost='$COST)
 
-  echo $result | tee o-watts | jq -r '"result=\(.result) coins_left=\(.user_data.money // "?")"'
+  echo $result | tee o/watts | jq -r '"result=\(.result) coins_left=\(.user_data.money // "?")"'
 
   if [ $(echo $result | jq .result) == "false" ]; then
     echo $result | jq .result_message[0]

@@ -27,9 +27,11 @@ function toStars() {
 }
 
 
+mkdir -p o
+
 # caching cards map
-echo "" > vars
-cat cards-w-id-and-rarity | while read i
+echo "" > o/vars
+cat o/cards-w-id-and-rarity | while read i
 do
 
   ## 10003 2 Toad Licking
@@ -38,39 +40,39 @@ do
   unit=${i%% *}
   key=unit_${unit}
   escaped=${i//\$/\\$}
-  echo $key="\"$escaped\"" >> vars
+  echo $key="\"$escaped\"" >> o/vars
 done
-source vars
+source o/vars
 
 # caching show/category metadata: meta_10003="FG obj"
-echo "" > meta_vars
-cat cards-w-meta | while read i
+echo "" > o/meta_vars
+cat o/cards-w-meta | while read i
 do
   unit=${i%% *}
   rest=${i#* }
-  echo meta_${unit}="\"$rest\"" >> meta_vars
+  echo meta_${unit}="\"$rest\"" >> o/meta_vars
 done
-source meta_vars
+source o/meta_vars
 
 # caching per-level power: power_110249_18=128
-echo "" > power_vars
-cat cards-w-power | while read id lvl pwr
+echo "" > o/power_vars
+cat o/cards-w-power | while read id lvl pwr
 do
-  echo power_${id}_${lvl}=${pwr} >> power_vars
+  echo power_${id}_${lvl}=${pwr} >> o/power_vars
 done
-source power_vars
+source o/power_vars
 
 # caching PC skill ids + the level at which the card is fully fused:
 # skillmax_110001=18  skills_110001="pierce,poison,weaken"
-echo "" > skill_vars
-cat cards-w-skills | while read id maxlvl ids
+echo "" > o/skill_vars
+cat o/cards-w-skills | while read id maxlvl ids
 do
-  echo skillmax_${id}=${maxlvl} >> skill_vars
-  echo skills_${id}="\"$ids\"" >> skill_vars
+  echo skillmax_${id}=${maxlvl} >> o/skill_vars
+  echo skills_${id}="\"$ids\"" >> o/skill_vars
 done
-source skill_vars
+source o/skill_vars
 
-for i in `cat units-w-levels`
+for i in `cat o/units-w-levels`
 do
 
   ## 10001-18-null

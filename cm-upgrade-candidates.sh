@@ -7,7 +7,8 @@
 # -c: just show the cached output file, skip recomputation
 #
 
-OUTFILE=o-cm-upgrade-candidates
+OUTFILE=o/cm-upgrade-candidates
+mkdir -p o
 
 cached_only=false
 while getopts "c" opt; do

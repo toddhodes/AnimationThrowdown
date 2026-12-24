@@ -12,21 +12,22 @@
 
 user_id=`grep user_id ~/.at_creds | cut -d= -f2`
 password_hash=`grep password_hash ~/.at_creds | cut -d= -f2`
+mkdir -p o
 
-out=units-w-levels
+out=o/units-w-levels
 
-curl -s 'https://cb-live.synapsegames.com/api.php?message=init&user_id='$user_id --data 'password='$password_hash > /tmp/user.json
+curl -s 'https://cb-live.synapsegames.com/api.php?message=init&user_id='$user_id --data 'password='$password_hash > o/user.json
 echo "retrieved user.json"
 
 # there is no mastery here anymore, will be null -- but, ignore that, we don't use it
-cat /tmp/user.json | jq '.user_units[] | {id: .unit_id, level: .level, mastery: .mastery_level}' | paste -d " " - - - - - \
+cat o/user.json | jq '.user_units[] | {id: .unit_id, level: .level, mastery: .mastery_level}' | paste -d " " - - - - - \
    | awk '{ print $3, $5, $7}' | tr -d \" | sort | sed 's/, /-/g' > $out
 
 echo "wrote $out"
 wc -l $out
 
-cat /tmp/user.json | jq -r '.user_combo_mastery | to_entries[] | "\(.key)-\(.value.level)"' | sort \
-   > ids-with-cm
+cat o/user.json | jq -r '.user_combo_mastery | to_entries[] | "\(.key)-\(.value.level)"' | sort \
+   > o/ids-with-cm
 
-echo "wrote ids-with-cm"
-wc -l ids-with-cm
+echo "wrote o/ids-with-cm"
+wc -l o/ids-with-cm

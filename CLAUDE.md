@@ -23,12 +23,12 @@ All scripts read credentials from this file at runtime.
 
 ```bash
 make            # full refresh: fetch card data + user units + generate all output files
-make cards      # fetch global card definitions -> cards-w-id-and-rarity
-make deck       # fetch user's owned units -> units-w-levels + ids-with-cm
+make cards      # fetch global card definitions -> o/cards-w-id-and-rarity
+make deck       # fetch user's owned units -> o/units-w-levels + o/ids-with-cm
 make gen_cards  # generate Decks/CARDS from local data files
 make gen_cm     # generate Combos/ComboMastery* from local data files
 make cm         # cards + deck + gen_cm (skips gen_cards)
-make clean      # remove intermediate files (cards-w-id-and-rarity, units-w-levels, ids-with-cm, vars, o-*)
+make clean      # remove the o/ dir of intermediate files (card data, API responses, vars)
 ```
 
 For searching your deck and combo mastery together:
@@ -40,26 +40,26 @@ For searching your deck and combo mastery together:
 
 ### Fetch phase (network calls)
 
-- `get-cards` — calls `getStaticFiles` to get the CDN URL for global card data, then fetches it. Writes `cards-w-id-and-rarity` (format: `<id> <rarity> <name>`, one card per line, rarity 1–5 = C/R/E/L/M). Also writes `cards-w-skills` for PCs (`card_type == "final_form"`): `<id> <max_level> <comma-separated-skill-ids>`, where `max_level` is the highest level in the card's `.upgrade[]` array (i.e. the raw level corresponding to a fully-fused "6**"-style display) and the skill ids are the union of `.skill[].id` across the base card and all upgrade levels.
+- `get-cards` — calls `getStaticFiles` to get the CDN URL for global card data, then fetches it. Writes `o/cards-w-id-and-rarity` (format: `<id> <rarity> <name>`, one card per line, rarity 1–5 = C/R/E/L/M). Also writes `o/cards-w-skills` for PCs (`card_type == "final_form"`): `<id> <max_level> <comma-separated-skill-ids>`, where `max_level` is the highest level in the card's `.upgrade[]` array (i.e. the raw level corresponding to a fully-fused "6**"-style display) and the skill ids are the union of `.skill[].id` across the base card and all upgrade levels.
 - `get-deck` — calls `init` API with user credentials. Writes:
-  - `units-w-levels` — user's owned cards: `<unit_id>-<level>-<mastery_level>`
-  - `ids-with-cm` — combos with CM level: `<combo_id>-<cm_level>`
-  - `/tmp/user.json` — raw API response (used by `gen-cm-tokens`)
+  - `o/units-w-levels` — user's owned cards: `<unit_id>-<level>-<mastery_level>`
+  - `o/ids-with-cm` — combos with CM level: `<combo_id>-<cm_level>`
+  - `o/user.json` — raw API response (used by `gen-cm-tokens`)
 
 ### Generate phase (pure local computation)
 
-- `gen-cards` — joins `cards-w-id-and-rarity` + `units-w-levels` via shell variable cache in `vars`. Outputs card lines like `E Cute Witch of the North: 5**`; Makefile pipes through `sort | uniq -c` to produce `Decks/CARDS`. Also joins `cards-w-skills` (cached in `skill_vars`): when a PC's owned level equals its `max_level`, its skill ids are appended after a ` - ` separator (e.g. `... 84 - pierce, poison, weaken`); non-maxed PCs and non-PC cards get no skill suffix.
-- `gen-cm` — joins `ids-with-cm` + `cards-w-id-and-rarity`. Writes `Combos/ComboMasteryLevels`.
-- `gen-cm-tokens` — parses `/tmp/user.json` for mastery token items (item IDs starting with `2` + 6-digit combo ID) and mastery stones (item ID `200008`). Writes `Combos/ComboMasteryTokens`.
-- `gen-cm-combined` — joins `ComboMasteryLevels` + `ComboMasteryTokens` using shell `join`. Writes `Combos/ComboMastery` (the human-readable output).
+- `gen-cards` — joins `o/cards-w-id-and-rarity` + `o/units-w-levels` via shell variable cache in `o/vars`. Outputs card lines like `E Cute Witch of the North: 5**`; Makefile pipes through `sort | uniq -c` to produce `Decks/CARDS`. Also joins `o/cards-w-skills` (cached in `o/skill_vars`): when a PC's owned level equals its `max_level`, its skill ids are appended after a ` - ` separator (e.g. `... 84 - pierce, poison, weaken`); non-maxed PCs and non-PC cards get no skill suffix.
+- `gen-cm` — joins `o/ids-with-cm` + `o/cards-w-id-and-rarity`. Writes `o/ComboMasteryLevels`.
+- `gen-cm-tokens` — parses `o/user.json` for mastery token items (item IDs starting with `2` + 6-digit combo ID) and mastery stones (item ID `200008`). Writes `o/ComboMasteryTokens`.
+- `gen-cm-combined` — joins `o/ComboMasteryLevels` + `o/ComboMasteryTokens` using shell `join`. Writes `Combos/ComboMastery` (the human-readable output).
 
-### The `vars` file
+### The `o/vars` file
 
-`gen-cards` generates `vars` as a sourceable shell file mapping unit IDs to their full card string: `unit_10003="10003 2 Toad Licking"`. Purchase scripts (`buy-1k-epic-stones.sh`, `buy-50kcoin-pack.sh`, `buy-golden-turd.sh`, `buy-watts-converter.sh`) source `vars` to resolve unit IDs in API responses back to card names. **These scripts will exit with an error if `vars` doesn't exist** — run `make` first.
+`gen-cards` generates `o/vars` as a sourceable shell file mapping unit IDs to their full card string: `unit_10003="10003 2 Toad Licking"`. Purchase scripts (`buy-1k-epic-stones.sh`, `buy-50kcoin-pack.sh`, `buy-golden-turd.sh`, `buy-watts-converter.sh`) source `o/vars` to resolve unit IDs in API responses back to card names. **These scripts will exit with an error if `o/vars` doesn't exist** — run `make` first.
 
-### Output files (`o-*`)
+### Output files (`o/`)
 
-Each API-calling script tees its response to an `o-*` file (e.g., `o-adventure_battle`, `o-auto_battle`, `o-epicstone`, `o-watts`). These serve as a cache of the last API response and are read by some scripts for follow-up `jq` queries.
+Each API-calling script tees its response to a file in `o/` (e.g., `o/adventure_battle`, `o/auto_battle`, `o/epicstone`, `o/watts`). These serve as a cache of the last API response and are read by some scripts for follow-up `jq` queries.
 
 ## Script Categories
 
@@ -75,9 +75,9 @@ Each API-calling script tees its response to an `o-*` file (e.g., `o-adventure_b
 - `arena-sfc-to-rank.sh <min-SFC> [energy] [fights]` — fights until SFC rating exceeds target
 
 **Purchasing**
-- `buy-golden-turd.sh [n]` — buys item 63 (golden turd pack), resolves card name from `vars`
-- `buy-50kcoin-pack.sh [n]` — buys item 66 (50k coin pack), resolves card name from `vars`
-- `buy-1k-epic-stones.sh [n]` — uses item 200009 (epic stone), resolves card name from `vars`
+- `buy-golden-turd.sh [n]` — buys item 63 (golden turd pack), resolves card name from `o/vars`
+- `buy-50kcoin-pack.sh [n]` — buys item 66 (50k coin pack), resolves card name from `o/vars`
+- `buy-1k-epic-stones.sh [n]` — uses item 200009 (epic stone), resolves card name from `o/vars`
 - `buy-watts-converter.sh [n]` — buys item 82 (watts) one at a time with delay
 - `convert-coins-to-watts.sh` / `buy-watts.sh` — buys item 83 (giggity watts at 3000 coins each), auto-calculates how many to buy from current coin balance
 - `count-stones-and-gems.sh [n]` — calculates cumulative gem/stone cost for n purchases (escalating price formula)

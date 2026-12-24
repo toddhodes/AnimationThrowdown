@@ -15,8 +15,9 @@ gen_cards:
 	time ./gen-cards | sort | uniq -c > Decks/CARDS
 
 gen_cm:
-	time ./gen-cm > Combos/ComboMasteryLevels
-	./gen-cm-tokens | sort -rn > Combos/ComboMasteryTokens
+	mkdir -p o
+	time ./gen-cm > o/ComboMasteryLevels
+	./gen-cm-tokens | sort -rn > o/ComboMasteryTokens
 	./gen-cm-combined > Combos/ComboMastery
 
 cm: cards deck gen_cm
@@ -27,4 +28,4 @@ diff:
 	git diff Decks/CARDS | grep ^\\+
 
 clean:
-	rm	-f cards-w-id-and-rarity cards-w-meta cards-w-power cards-w-skills units-w-levels ids-with-cm vars meta_vars power_vars skill_vars o-* Combos/ComboMasteryLevels Combos/ComboMasteryTokens
+	rm	-rf o/
