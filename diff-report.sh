@@ -156,6 +156,8 @@ function header(s) { printf "\n== %s ==\n", s }
 END {
     # card sections: sorted by name, like Decks/CARDS
     bycard = "sort"
+    # PCs and items/chars: most maxed copies first; the hidden leading count is the sort key, cut off after
+    bycount = "sort -t \"\t\" -k1,1nr -k2 | cut -f2-"
     # ---- totals ----
     for (nm in names) {
         if (type[nm] != "PC") continue
@@ -178,7 +180,7 @@ END {
     cnt = 0
     for (nm in names) {
         if (type[nm] == "PC" && new_max[nm] > old_max[nm]) {
-            printf "  %-34s %-6s %-5s %-20s %3s  x%d -> x%d  %s\n", nm, show[nm], type[nm], bges[nm], power_of(nm), old_max[nm], new_max[nm], cm_str(nm) | bycard
+            printf "%d\t  %-34s %-6s %-5s %-20s %3s  x%d -> x%d  %s\n", new_max[nm], nm, show[nm], type[nm], bges[nm], power_of(nm), old_max[nm], new_max[nm], cm_str(nm) | bycount
             if (old_max[nm] == 0)
                 add_change(nm, "newly maxed PC")
             else if (new_max[nm] - old_max[nm] >= min_gain + 0)
@@ -186,7 +188,7 @@ END {
             cnt++
         }
     }
-    close(bycard)
+    close(bycount)
     if (!cnt) print "  (none)"
 
     # PCs with enough unmaxed copies to fuse one more maxed copy than before
@@ -209,7 +211,7 @@ END {
     cnt = 0
     for (nm in names) {
         if (type[nm] != "PC" && new_max[nm] > old_max[nm]) {
-            printf "  %-34s %-6s %-5s %-20s %3s  x%d -> x%d\n", nm, show[nm], type[nm], bges[nm], power_of(nm), old_max[nm], new_max[nm] | bycard
+            printf "%d\t  %-34s %-6s %-5s %-20s %3s  x%d -> x%d\n", new_max[nm], nm, show[nm], type[nm], bges[nm], power_of(nm), old_max[nm], new_max[nm] | bycount
             if (old_max[nm] == 0)
                 add_change(nm, "newly maxed " type[nm])
             else if (new_max[nm] - old_max[nm] >= min_gain + 0)
@@ -217,7 +219,7 @@ END {
             cnt++
         }
     }
-    close(bycard)
+    close(bycount)
     if (!cnt) print "  (none)"
 
     # ---- CM changes ----
