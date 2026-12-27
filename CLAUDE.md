@@ -29,7 +29,12 @@ make gen_cards  # generate Decks/CARDS from local data files
 make gen_cm     # generate Combos/ComboMastery* from local data files
 make cm         # cards + deck + gen_cm (skips gen_cards)
 make clean      # remove the o/ dir of intermediate files (card data, API responses, vars)
+make d          # ./diff-report.sh: notable changes in Decks/CARDS + Combos/ComboMastery since HEAD
+make diff       # raw added lines of `git diff Decks/CARDS`
 ```
+
+`make gen_cards` truncates `Decks/CARDS` first and only fills it when `gen-cards` finishes (it takes a while), so an
+empty `Decks/CARDS` usually just means a `make` is still running: check `ps` before treating it as broken.
 
 For searching your deck and combo mastery together:
 ```bash
@@ -61,6 +66,10 @@ For searching your deck and combo mastery together:
 
 Each API-calling script tees its response to a file in `o/` (e.g., `o/adventure_battle`, `o/auto_battle`, `o/epicstone`, `o/watts`). These serve as a cache of the last API response and are read by some scripts for follow-up `jq` queries.
 
+All temp/intermediate output lives in `o/` (gitignored; `make clean` is `rm -rf o`). A new script that writes temp
+output should write it under `o/` and run `mkdir -p o` first, since `o/` doesn't exist in a fresh checkout. Scripts
+assume they run from the repo root (relative paths).
+
 ## Script Categories
 
 **Adventure automation**
@@ -82,6 +91,16 @@ Each API-calling script tees its response to a file in `o/` (e.g., `o/adventure_
 - `convert-coins-to-watts.sh` / `buy-watts.sh` — buys item 83 (giggity watts at 3000 coins each), auto-calculates how many to buy from current coin balance
 - `count-stones-and-gems.sh [n]` — calculates cumulative gem/stone cost for n purchases (escalating price formula)
 
+**Analysis (local only, no network calls; run `make` first for fresh data)**
+- `diff-report.sh [-n min-group-size] [-m min-copy-gain] [base-ref]` — compares the working copy of `Decks/CARDS` and `Combos/ComboMastery` against a git ref (default `HEAD`): totals, PCs and items/chars with new or more maxed copies (`x0 -> x1` = newly maxed), PCs that just became maxable, CM level changes, and BGE groups with several changed cards
+- `find-fusable.sh [-a]` — PCs (with `-a` also items/chars) holding enough singles/duals to fuse a quad now
+- `find-recyclable.sh [--item-cap N]` — surplus char/item copies beyond the quads we'll ever need (PCs are never recycled)
+- `cm-upgrade-candidates.sh [-c]` — `6**` PCs with enough mastery tokens to go up a CM level
+- `cardAndCmGrep.sh <pattern>` — grep `Decks/CARDS` and `Combos/ComboMastery` together
+
+Report scripts print card rows in `Decks/CARDS` column order: name, show, type, BGE, power, then any extra columns.
+Power is what matters when scanning: top PCs are 128 (or near it), top items 112/116.
+
 ## Key API Patterns
 
 All calls POST to `https://cb-live.synapsegames.com/api.php?message=<action>&user_id=<id>` with `password=<hash>` in the POST body.
@@ -92,12 +111,30 @@ The `result` field in responses is `true`/`false`; on failure, `result_message[0
 
 ## Output File Formats
 
-**`Decks/CARDS`** — `<count> <rarity-letter> <name>: <level><stars> <show> <card-type> [<power>] [- <skills>]` where:
-- Stars (`*`, `**`) indicate fuse cycles beyond max level (e.g., `6**` = max-fused legendary)
+**`Decks/CARDS`** — `<count> <rarity-letter> <name>: <level><stars> <show> <card-type> [<bge>] [<power>] [- <skills>]` where:
+- Stars (`*`, `**`) indicate fuse cycles beyond max level (e.g., `6**` = max-fused legendary); see Fusing below
 - Show: `FG` `AD` `BB` `KotH` `FT` `Archer` `gen` (generic cross-show)
-- Card type: `PC` (power card / combo, has Combo Mastery), `item` (base single-show card), `chr` (character card)
+- Card type: `PC` (power card / combo, has Combo Mastery), `item` (base single-show card), `char` (character card)
+- BGE: the card's battleground-effect trait(s), e.g. `musical`, `toy`, `artistic`, `disguised`; several are joined
+  with `/` (`disguised/musical`). Optional: some chars have none, so the field after the card type may be the power.
+  A batch of new/maxed cards in the same BGE is notable (that's what `diff-report.sh`'s BGE groups look for).
+- Power: the card's power at its current level. The power at max (`6**` etc.) is what counts.
+- A name can appear in more than one rarity (e.g. `E` and `L` Cute Witch of the North); those don't fuse together,
+  so key cards by name + rarity when counting copies.
 - Skills (only shown for fully-fused/max-level PCs, e.g. `6**`): comma-separated skill ids like `pierce, poison, weaken`, separated from power by ` - `
 
-**`Combos/ComboMastery`** — `<cm-level> | <combo-name> | <token-count>` (token count omitted when 0; CM level 0–3).
+**`Combos/ComboMastery`** — `<cm-level> | <combo-name> | <token-count>` (token count omitted when 0; CM level 0–5).
+- The combo name is the PC's name. A combo can share its name with an item (e.g. Artsy Tina), so when looking a
+  combo up in the card data prefer the `final_form`/PC entry.
+- Upgrade cost in that combo's tokens: 0→1: 5, 1→2: 25, 2→3: 25, 3→4: 35, 4→5: 40; 5 is max.
+- One non-combo row, `<n> | Mastery Stone`, is the generic Mastery Stone currency; skip it when parsing levels.
+
+## Fusing
+
+- Levels 1–6 are a tier; within a tier, levelling up costs resources, not card copies.
+- Fusing 2 copies of a tier makes 1 copy of the next: 2 plain (`1`–`6`) → `1*`, 2 starred → `1**`.
+- Terminology (as in `find-recyclable.sh`): a plain copy is a single, a `*` copy a dual, a `**` copy a quad. A quad
+  takes 4 base copies: 4 singles, 2 singles + 1 dual, or 2 duals.
+- Max rank per rarity: Epic `5**`, Legendary `6**`, Mythic `7**`. "Maxed" means that top rank, not `6**` for all.
 
 **`Decks/Clash/`**, **`Decks/Melee/`**, **`Decks/Siege/`** — static text files storing named deck configurations for specific game modes (Clash events, Melee, Siege). Manually maintained.
